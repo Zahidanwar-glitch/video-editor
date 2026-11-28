@@ -1,0 +1,834 @@
+{
+ "title": "Why Can't We Just Print More Money? (A Robot Investigates)",
+ "voice": "af_heart",
+ "speed": 0.9,
+ "gap": 0.45,
+ "shots": [
+  {
+   "scene": "machine",
+   "p": {},
+   "beats": [
+    "Humans, I have a question.",
+    "You work forty hours a week for little pieces of paper. And your governments own the machines that print the paper.",
+    "So why doesn't anyone just press the button? Print enough for everybody, and nobody is poor, ever again."
+   ]
+  },
+  {
+   "scene": "host",
+   "p": {
+    "mood": "open",
+    "lines": [
+     {
+      "t": "I'm Pixel.",
+      "at": 0,
+      "c": "#6fefff"
+     },
+     {
+      "t": "A robot trying to",
+      "at": 0
+     },
+     {
+      "t": "understand your money.",
+      "at": 0
+     },
+     {
+      "t": "It has been tried.",
+      "at": 1,
+      "c": "#ffd95e"
+     },
+     {
+      "t": "It ends with wheelbarrows.",
+      "at": 1,
+      "c": "#ff8fa3"
+     }
+    ]
+   },
+   "beats": [
+    "I'm Pixel. I'm a robot, and I'm trying to understand your money.",
+    "I looked into this idea. It has been tried, many times. And it keeps ending the same way, with people carrying their wages home in a wheelbarrow.",
+    "To see why, we need to build a tiny economy. Let's use an island."
+   ]
+  },
+  {
+   "scene": "title",
+   "p": {
+    "n": "Part 1",
+    "t": "The Island"
+   },
+   "beats": [
+    "Part one. The island."
+   ]
+  },
+  {
+   "scene": "island",
+   "p": {
+    "coins": [
+     100,
+     100,
+     0
+    ],
+    "loaves": [
+     10,
+     10,
+     0
+    ],
+    "price": [
+     10,
+     10,
+     0
+    ],
+    "show": {
+     "people": 0,
+     "coins": 0,
+     "bakery": 1,
+     "price": 2
+    },
+    "cap": [
+     {
+      "t": "10 people. 100 coins.",
+      "at": 0
+     },
+     {
+      "t": "1 bakery. 10 loaves a day.",
+      "at": 1
+     },
+     {
+      "t": "100 coins \u00f7 10 loaves = 10 coins a loaf",
+      "at": 2
+     }
+    ]
+   },
+   "beats": [
+    "Ten people live here. Together, they own one hundred coins. That is all the money that exists.",
+    "There is one bakery, and it bakes ten loaves of bread a day. That is all the stuff that exists.",
+    "A hundred coins chasing ten loaves. So a loaf settles at about ten coins. Everybody eats. Everybody is calm."
+   ]
+  },
+  {
+   "scene": "island",
+   "p": {
+    "coins": [
+     100,
+     200,
+     0
+    ],
+    "loaves": [
+     10,
+     10,
+     0
+    ],
+    "price": [
+     10,
+     20,
+     3
+    ],
+    "rain": 0,
+    "queue": 1,
+    "cap": [
+     {
+      "t": "I print 100 new coins.",
+      "at": 0
+     },
+     {
+      "t": "Everyone feels rich!",
+      "at": 1
+     },
+     {
+      "t": "Still only 10 loaves.",
+      "at": 2
+     },
+     {
+      "t": "So the price doubles.",
+      "at": 3
+     }
+    ]
+   },
+   "beats": [
+    "Now I do something generous. Overnight, I print one hundred new coins and hand them out. Everyone's money just doubled.",
+    "The islanders wake up feeling rich. They all run to the bakery, to buy two loaves instead of one.",
+    "But the baker still has ten loaves. Not twenty. Ten.",
+    "So she does what any sensible baker would do with a line out the door. She raises the price. A loaf now costs twenty coins."
+   ]
+  },
+  {
+   "scene": "scale",
+   "p": {
+    "money": [
+     100,
+     200,
+     0
+    ],
+    "bread": [
+     10,
+     10,
+     0
+    ],
+    "lines": [
+     {
+      "t": "Money doubled. Bread did not.",
+      "at": 0
+     },
+     {
+      "t": "Twice the coins, half the value each.",
+      "at": 1
+     },
+     {
+      "t": "Money is a ticket for wealth, not wealth.",
+      "at": 2,
+      "c": "#ffd95e"
+     }
+    ]
+   },
+   "beats": [
+    "Look at what actually changed. The money doubled. The bread did not.",
+    "Everyone holds twice as many coins, and each coin buys exactly half as much. Nobody is richer. The numbers just got bigger.",
+    "This is the first thing I learned about your money. Money is not wealth. Money is a ticket for claiming wealth. And printing tickets does not bake bread."
+   ]
+  },
+  {
+   "scene": "title",
+   "p": {
+    "n": "Part 2",
+    "t": "It Gets Worse"
+   },
+   "beats": [
+    "Part two. It gets worse."
+   ]
+  },
+  {
+   "scene": "cards",
+   "p": {
+    "title": "Printing moves wealth. It doesn't make it.",
+    "items": [
+     {
+      "icon": "granny",
+      "t": "Savers lose",
+      "s": "50 coins: 5 loaves, now 2\u00bd",
+      "at": 0
+     },
+     {
+      "icon": "clock",
+      "t": "Last in line loses",
+      "s": "new prices, old wages",
+      "at": 2
+     },
+     {
+      "icon": "bill",
+      "t": "Borrowers win",
+      "s": "debts shrink in real terms",
+      "at": 3
+     }
+    ]
+   },
+   "beats": [
+    "Doubling the money did not hurt everyone equally. Meet Granny. She saved fifty coins over her whole life. Yesterday, that was five loaves. Today, it is two and a half.",
+    "I never took a single coin from her. But I took half of her bread. Printing money is a quiet tax on everyone who saved.",
+    "And the new coins do not land on everyone at once. Whoever gets them first, spends them at the old prices. Whoever gets them last, faces the new prices with the old wages.",
+    "People with debts actually come out ahead, because the coins they owe are now worth less. So printing does not create wealth. It moves it, from savers to borrowers. And the biggest borrower on any island is usually the government."
+   ]
+  },
+  {
+   "scene": "island",
+   "p": {
+    "coins": [
+     200,
+     200,
+     0
+    ],
+    "loaves": [
+     10,
+     0,
+     2
+    ],
+    "price": [
+     10,
+     10,
+     0
+    ],
+    "locked": 0,
+    "backdoor": 2,
+    "cap": [
+     {
+      "t": "\"Just ban price rises!\"",
+      "at": 0
+     },
+     {
+      "t": "200 coins still hunt 10 loaves.",
+      "at": 1
+     },
+     {
+      "t": "Sold out by breakfast.",
+      "at": 2
+     },
+     {
+      "t": "A price is a signal.",
+      "at": 3
+     }
+    ]
+   },
+   "beats": [
+    "Some humans suggest a fix. What if the government simply orders the baker to keep the price at ten coins?",
+    "Many rulers have tried that too. The price tag stays at ten. But there are still only ten loaves, and two hundred coins hunting for them.",
+    "The bread sells out by breakfast. The shelves are empty by noon. And the loaves that are left get sold out the back door, for thirty.",
+    "A price is not just a number. It is a signal, telling the island how scarce something is. Covering the fuel gauge does not fill the tank."
+   ]
+  },
+  {
+   "scene": "line",
+   "p": {
+    "title": "Price of one loaf on the island",
+    "pts": [
+     [
+      0,
+      10
+     ],
+     [
+      1,
+      20
+     ],
+     [
+      2,
+      26
+     ],
+     [
+      3,
+      36
+     ],
+     [
+      4,
+      52
+     ],
+     [
+      5,
+      80
+     ],
+     [
+      6,
+      130
+     ],
+     [
+      7,
+      230
+     ],
+     [
+      8,
+      430
+     ],
+     [
+      9,
+      900
+     ]
+    ],
+    "xl": [
+     "Day 1",
+     "",
+     "",
+     "",
+     "Day 5",
+     "",
+     "",
+     "",
+     "",
+     "Day 10"
+    ],
+    "unit": " coins",
+    "at": 1,
+    "dur": 9,
+    "notes": [
+     {
+      "t": "People expect more printing...",
+      "at": 1
+     },
+     {
+      "t": "...so they spend faster...",
+      "at": 2
+     },
+     {
+      "t": "HYPERINFLATION",
+      "at": 3,
+      "c": "#ff6b6b"
+     }
+    ],
+    "illus": true
+   },
+   "beats": [
+    "And here is where it becomes dangerous. Humans learn.",
+    "If the islanders expect me to print again tomorrow, holding coins is a losing game. So they spend them the moment they get them.",
+    "Money starts moving faster, which pushes prices up even more, which makes people spend even faster. The price stops climbing, and starts accelerating.",
+    "You have a word for this. Hyperinflation."
+   ]
+  },
+  {
+   "scene": "title",
+   "p": {
+    "n": "Part 3",
+    "t": "This Really Happened"
+   },
+   "beats": [
+    "Part three. This really happened."
+   ]
+  },
+  {
+   "scene": "story",
+   "p": {
+    "place": "Berlin, Germany",
+    "year": "1923",
+    "prop": "wheelbarrow",
+    "num": {
+     "from": 160,
+     "to": 200000000000,
+     "at": 2,
+     "unit": "marks for one loaf"
+    },
+    "lines": [
+     {
+      "t": "War debts, paid with the printing press",
+      "at": 0
+     },
+     {
+      "t": "Late 1922: about 160 marks",
+      "at": 1
+     },
+     {
+      "t": "Late 1923: about 200 billion",
+      "at": 2,
+      "c": "#ff6b6b"
+     },
+     {
+      "t": "$1 = over 4 trillion marks",
+      "at": 3
+     }
+    ]
+   },
+   "beats": [
+    "Germany, nineteen twenty-three. The government owed enormous debts after the First World War, and it paid its bills by printing marks.",
+    "At the end of nineteen twenty-two, a loaf of bread in Berlin cost about one hundred and sixty marks.",
+    "One year later, the same loaf cost around two hundred billion.",
+    "Workers were paid twice a day, and ran to the shops before the prices changed. One American dollar was worth more than four trillion marks. People burned banknotes in the stove, because the paper was cheaper than firewood."
+   ]
+  },
+  {
+   "scene": "story",
+   "p": {
+    "place": "Zimbabwe",
+    "year": "2008",
+    "prop": "note",
+    "note": "100,000,000,000,000",
+    "lines": [
+     {
+      "t": "Output collapsed. Printing covered the gap.",
+      "at": 0
+     },
+     {
+      "t": "Prices doubling about every 24 hours",
+      "at": 1,
+      "c": "#ff6b6b"
+     },
+     {
+      "t": "A 100 trillion dollar banknote",
+      "at": 2
+     },
+     {
+      "t": "Record: Hungary 1946, doubling every ~15 hours",
+      "at": 3
+     }
+    ]
+   },
+   "beats": [
+    "Zimbabwe, two thousand and eight. Farm output had collapsed, and the government printed money to cover its spending.",
+    "At the peak, one economist estimated that prices were doubling roughly every twenty-four hours.",
+    "The central bank printed a note worth one hundred trillion dollars. Soon after, people simply refused to use the currency at all.",
+    "And the all-time record belongs to Hungary, in nineteen forty-six, where prices doubled about every fifteen hours.",
+    "Different countries, different centuries, same pattern. The stuff was shrinking, and the money was multiplying."
+   ]
+  },
+  {
+   "scene": "title",
+   "p": {
+    "n": "Part 4",
+    "t": "But Wait..."
+   },
+   "beats": [
+    "Part four. But wait. Because my data contains something confusing."
+   ]
+  },
+  {
+   "scene": "line",
+   "p": {
+    "title": "US inflation after the 2008 crisis (CPI, % per year)",
+    "pts": [
+     [
+      2009,
+      -0.4
+     ],
+     [
+      2010,
+      1.6
+     ],
+     [
+      2011,
+      3.2
+     ],
+     [
+      2012,
+      2.1
+     ],
+     [
+      2013,
+      1.5
+     ],
+     [
+      2014,
+      1.6
+     ],
+     [
+      2015,
+      0.1
+     ],
+     [
+      2016,
+      1.3
+     ],
+     [
+      2017,
+      2.1
+     ],
+     [
+      2018,
+      2.4
+     ],
+     [
+      2019,
+      1.8
+     ]
+    ],
+    "xl": [
+     "2009",
+     "",
+     "2011",
+     "",
+     "2013",
+     "",
+     "2015",
+     "",
+     "2017",
+     "",
+     "2019"
+    ],
+    "unit": "%",
+    "ymin": -2,
+    "ymax": 10,
+    "target": 2,
+    "at": 0,
+    "dur": 7,
+    "notes": [
+     {
+      "t": "Trillions of new dollars created...",
+      "at": 0
+     },
+     {
+      "t": "...and inflation stayed low.",
+      "at": 0,
+      "c": "#7be495",
+      "d": 4
+     },
+     {
+      "t": "Hidden assumption: the bakery was full.",
+      "at": 1,
+      "c": "#ffd95e"
+     }
+    ]
+   },
+   "beats": [
+    "After the financial crisis of two thousand eight, the central bank of the United States created trillions of new dollars. And for the next ten years, inflation stayed low.",
+    "So is the island wrong? No. The island had a hidden assumption. The bakery was already baking as much as it could."
+   ]
+  },
+  {
+   "scene": "island",
+   "p": {
+    "coins": [
+     100,
+     200,
+     1
+    ],
+    "loaves": [
+     10,
+     20,
+     1
+    ],
+    "price": [
+     10,
+     10,
+     0
+    ],
+    "ovens": [
+     2,
+     4,
+     1
+    ],
+    "rain": 1,
+    "start_idle": true,
+    "cap": [
+     {
+      "t": "Half the ovens are cold.",
+      "at": 0
+     },
+     {
+      "t": "New money wakes them up.",
+      "at": 1
+     },
+     {
+      "t": "Money \u00d72. Bread \u00d72. Price: same.",
+      "at": 2
+     },
+     {
+      "t": "And much of it sat in banks.",
+      "at": 3
+     }
+    ]
+   },
+   "beats": [
+    "Imagine instead that half the ovens are cold, and half the bakers are unemployed, because nobody has coins to spend.",
+    "Now, new money does something useful. People buy more bread. The baker lights the cold ovens, hires workers, and bakes twenty loaves.",
+    "The money doubled, and the bread doubled too. The price barely moves.",
+    "Also, much of that new money after two thousand eight never reached the bakery at all. It sat inside banks as reserves, instead of chasing bread."
+   ]
+  },
+  {
+   "scene": "line",
+   "p": {
+    "title": "US inflation 2020 to 2024 (CPI, % per year)",
+    "pts": [
+     [
+      0,
+      2.5
+     ],
+     [
+      1,
+      0.1
+     ],
+     [
+      2,
+      1.4
+     ],
+     [
+      3,
+      5.4
+     ],
+     [
+      4,
+      7.5
+     ],
+     [
+      5,
+      9.1
+     ],
+     [
+      6,
+      6.4
+     ],
+     [
+      7,
+      3.0
+     ],
+     [
+      8,
+      3.1
+     ]
+    ],
+    "xl": [
+     "Jan 2020",
+     "",
+     "Jan 2021",
+     "",
+     "Jan 2022",
+     "",
+     "Jan 2023",
+     "",
+     "Jan 2024"
+    ],
+    "unit": "%",
+    "ymin": -2,
+    "ymax": 10,
+    "target": 2,
+    "at": 0,
+    "dur": 16,
+    "notes": [
+     {
+      "t": "Money sent straight to households",
+      "at": 0
+     },
+     {
+      "t": "Money supply: up roughly 40% in 2 years",
+      "at": 1,
+      "c": "#ffd95e"
+     },
+     {
+      "t": "Peak: about 9%, a 40-year high",
+      "at": 2,
+      "c": "#ff6b6b"
+     },
+     {
+      "t": "Also: supply chains and energy prices",
+      "at": 3
+     }
+    ]
+   },
+   "beats": [
+    "Then came two thousand twenty. This time, new money went directly into people's bank accounts, while factories, ports and shops were shut.",
+    "In two years, the amount of money in the American economy grew by roughly forty percent. More coins, fewer loaves.",
+    "By the middle of two thousand twenty-two, prices were rising about nine percent a year, the fastest in four decades.",
+    "Economists still argue about how much of the blame belongs to the money, and how much to broken supply chains and energy prices. But the island would not have been surprised."
+   ]
+  },
+  {
+   "scene": "title",
+   "p": {
+    "n": "Part 5",
+    "t": "The Rule"
+   },
+   "beats": [
+    "Part five. So what is the rule?"
+   ]
+  },
+  {
+   "scene": "cards",
+   "p": {
+    "title": "When is new money dangerous?",
+    "items": [
+     {
+      "icon": "oven_cold",
+      "t": "Idle ovens",
+      "s": "new money = more bread",
+      "at": 0,
+      "c": "#7be495"
+     },
+     {
+      "icon": "oven_full",
+      "t": "Full ovens",
+      "s": "new money = higher prices",
+      "at": 0,
+      "c": "#ff6b6b",
+      "d": 3.2
+     },
+     {
+      "icon": "lock",
+      "t": "The lock",
+      "s": "central banks hold the button",
+      "at": 2
+     }
+    ]
+   },
+   "beats": [
+    "Here is my best summary, as a robot. New money is safe when it wakes up idle ovens. It is dangerous when the ovens are already full.",
+    "Print faster than the economy can make things, and you do not get richer. You just get bigger numbers on the price tags.",
+    "This is why most countries took the print button away from politicians, and gave it to a central bank, whose main job is to keep prices steady. It is a lock on the machine."
+   ]
+  },
+  {
+   "scene": "host",
+   "p": {
+    "mood": "open",
+    "icon": "coin",
+    "lines": [
+     {
+      "t": "A little new money,",
+      "at": 0
+     },
+     {
+      "t": "every year, on purpose.",
+      "at": 0
+     },
+     {
+      "t": "Target: about 2% a year",
+      "at": 1,
+      "c": "#7be495"
+     },
+     {
+      "t": "No wheelbarrows required.",
+      "at": 2,
+      "c": "#ffd95e"
+     }
+    ]
+   },
+   "beats": [
+    "And here is a detail that surprised me. Most central banks do create a little new money every year, on purpose.",
+    "They aim for prices to rise by about two percent a year.",
+    "Enough to keep people spending and lending. Not enough to send anyone shopping with a wheelbarrow."
+   ]
+  },
+  {
+   "scene": "host",
+   "p": {
+    "mood": "happy",
+    "icon": "loaf",
+    "lines": [
+     {
+      "t": "Can a country print",
+      "at": 0
+     },
+     {
+      "t": "its way to rich?",
+      "at": 0
+     },
+     {
+      "t": "No. Wealth is the bread.",
+      "at": 0,
+      "c": "#ffd95e"
+     },
+     {
+      "t": "Bake more. Bake better.",
+      "at": 1,
+      "c": "#7be495"
+     },
+     {
+      "t": "Money just keeps score.",
+      "at": 2,
+      "c": "#6fefff"
+     }
+    ]
+   },
+   "beats": [
+    "So, can a country print its way to being rich? No. Wealth is the bread. The houses, the medicine, the electricity. The things people can actually make and do.",
+    "The only way an island gets richer is by baking more, or baking better. More skills, better tools, new ideas.",
+    "Money just keeps score."
+   ]
+  },
+  {
+   "scene": "end",
+   "p": {
+    "lines": [
+     {
+      "t": "You cannot print bread.",
+      "at": 0,
+      "c": "#ffd95e"
+     },
+     {
+      "t": "Next question:",
+      "at": 1,
+      "c": "#6fefff"
+     },
+     {
+      "t": "Why do governments borrow trillions?",
+      "at": 1
+     },
+     {
+      "t": "And who are they borrowing from?",
+      "at": 1
+     },
+     {
+      "t": "Subscribe to follow the investigation",
+      "at": 2,
+      "c": "#ff8fa3"
+     }
+    ]
+   },
+   "beats": [
+    "I think I understand it now. You cannot print bread.",
+    "But I have a new question. If printing money is so dangerous, why do your governments borrow trillions of it instead? And who are they even borrowing from?",
+    "That is my next investigation. Subscribe, if you want to see what a robot makes of it. This was Pixel. Thank you for explaining yourselves."
+   ]
+  }
+ ]
+}

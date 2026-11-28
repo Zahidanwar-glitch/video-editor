@@ -1,6 +1,6 @@
 // Tiny Tales animation engine: deterministic canvas drawing, one frame per call.
 // Every function takes time in seconds so frames can be rendered in any order.
-const W = 1080, H = 1920;
+const W = window.TT_W || 1080, H = window.TT_H || 1920;
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const lerp = (a, b, t) => a + (b - a) * t;
 const seg = (t, a, b) => clamp((t - a) / (b - a));
