@@ -1,16 +1,16 @@
 {
- "title": "Why Can't We Just Print More Money? (A Robot Investigates)",
+ "title": "Why Can't We Just Print More Money?",
  "voice": "af_heart",
- "speed": 0.9,
- "gap": 0.45,
+ "speed": 0.93,
+ "gap": 0.42,
  "shots": [
   {
    "scene": "machine",
    "p": {},
    "beats": [
-    "Humans, I have a question.",
-    "You work forty hours a week for little pieces of paper. And your governments own the machines that print the paper.",
-    "So why doesn't anyone just press the button? Print enough for everybody, and nobody is poor, ever again."
+    "Okay, so here's something that bugged me for years.",
+    "Most of us work forty-odd hours a week for money. And the government literally owns the machine that prints it.",
+    "So why doesn't somebody just press the button? Print a pile for everybody, and poverty's done. Right?"
    ]
   },
   {
@@ -19,34 +19,34 @@
     "mood": "open",
     "lines": [
      {
-      "t": "I'm Pixel.",
+      "t": "Spoiler:",
       "at": 0,
       "c": "#6fefff"
      },
      {
-      "t": "A robot trying to",
+      "t": "it's been tried. A lot.",
       "at": 0
      },
      {
-      "t": "understand your money.",
-      "at": 0
-     },
-     {
-      "t": "It has been tried.",
+      "t": "It ends with",
       "at": 1,
       "c": "#ffd95e"
      },
      {
-      "t": "It ends with wheelbarrows.",
+      "t": "wheelbarrows.",
       "at": 1,
       "c": "#ff8fa3"
+     },
+     {
+      "t": "So let's build an island.",
+      "at": 2
      }
     ]
    },
    "beats": [
-    "I'm Pixel. I'm a robot, and I'm trying to understand your money.",
-    "I looked into this idea. It has been tried, many times. And it keeps ending the same way, with people carrying their wages home in a wheelbarrow.",
-    "To see why, we need to build a tiny economy. Let's use an island."
+    "Well, it turns out people have tried this. Quite a few times, actually.",
+    "And it tends to end the same way, with somebody pushing their wages home in a wheelbarrow. That's not a figure of speech, by the way. We'll get to it.",
+    "But to see why it goes wrong, I think it's easier to shrink the whole economy down to something tiny. So let's build an island."
    ]
   },
   {
@@ -99,9 +99,9 @@
     ]
    },
    "beats": [
-    "Ten people live here. Together, they own one hundred coins. That is all the money that exists.",
-    "There is one bakery, and it bakes ten loaves of bread a day. That is all the stuff that exists.",
-    "A hundred coins chasing ten loaves. So a loaf settles at about ten coins. Everybody eats. Everybody is calm."
+    "So, ten people live here. Between them they've got a hundred coins, and that's all the money there is.",
+    "There's one bakery, and it turns out ten loaves a day. For our purposes, that's the entire economy. Bread.",
+    "A hundred coins, ten loaves. So a loaf ends up costing about ten coins, everybody eats, and nobody's complaining."
    ]
   },
   {
@@ -144,10 +144,10 @@
     ]
    },
    "beats": [
-    "Now I do something generous. Overnight, I print one hundred new coins and hand them out. Everyone's money just doubled.",
-    "The islanders wake up feeling rich. They all run to the bakery, to buy two loaves instead of one.",
-    "But the baker still has ten loaves. Not twenty. Ten.",
-    "So she does what any sensible baker would do with a line out the door. She raises the price. A loaf now costs twenty coins."
+    "Now let's be generous. Overnight, we print another hundred coins and hand them out. Everybody's money just doubled.",
+    "And people wake up feeling pretty great about it. They head straight to the bakery, because now they can afford two loaves.",
+    "Except the baker still only has ten. She didn't get a second oven overnight.",
+    "So with a queue out the door and everyone waving coins at her, she does the obvious thing, and puts the price up. Twenty coins a loaf."
    ]
   },
   {
@@ -180,9 +180,9 @@
     ]
    },
    "beats": [
-    "Look at what actually changed. The money doubled. The bread did not.",
-    "Everyone holds twice as many coins, and each coin buys exactly half as much. Nobody is richer. The numbers just got bigger.",
-    "This is the first thing I learned about your money. Money is not wealth. Money is a ticket for claiming wealth. And printing tickets does not bake bread."
+    "So look at what actually changed here. The money doubled. The bread didn't.",
+    "Everybody's got twice the coins, and each coin buys about half as much. Nobody's actually better off. The numbers just got bigger.",
+    "And I think this is the bit that trips people up. Money isn't the wealth. It's more like a ticket you swap for the wealth. And you can print as many tickets as you like, it doesn't bake any more bread."
    ]
   },
   {
@@ -221,10 +221,10 @@
     ]
    },
    "beats": [
-    "Doubling the money did not hurt everyone equally. Meet Granny. She saved fifty coins over her whole life. Yesterday, that was five loaves. Today, it is two and a half.",
-    "I never took a single coin from her. But I took half of her bread. Printing money is a quiet tax on everyone who saved.",
-    "And the new coins do not land on everyone at once. Whoever gets them first, spends them at the old prices. Whoever gets them last, faces the new prices with the old wages.",
-    "People with debts actually come out ahead, because the coins they owe are now worth less. So printing does not create wealth. It moves it, from savers to borrowers. And the biggest borrower on any island is usually the government."
+    "Now, that doubling didn't hit everyone the same way. Take Granny. She's saved fifty coins over her whole life, which yesterday was five loaves. Today it's two and a half.",
+    "Nobody took a coin off her. But half of what her savings could buy is just gone. That's why economists sometimes call inflation a hidden tax on savers.",
+    "There's also a timing thing. The new coins don't land in everyone's pocket at once. Whoever gets them first, spends them at the old prices. Whoever gets them last, is stuck paying the new prices on the old wage.",
+    "And if you owe money, you actually come out ahead, because the coins you owe are worth less now. So printing doesn't really create wealth. It mostly shuffles it, from savers over to borrowers. And the biggest borrower around is usually the government."
    ]
   },
   {
@@ -267,10 +267,10 @@
     ]
    },
    "beats": [
-    "Some humans suggest a fix. What if the government simply orders the baker to keep the price at ten coins?",
-    "Many rulers have tried that too. The price tag stays at ten. But there are still only ten loaves, and two hundred coins hunting for them.",
-    "The bread sells out by breakfast. The shelves are empty by noon. And the loaves that are left get sold out the back door, for thirty.",
-    "A price is not just a number. It is a signal, telling the island how scarce something is. Covering the fuel gauge does not fill the tank."
+    "Okay, so the obvious fix. What if the government just tells the baker she's not allowed to raise the price?",
+    "This has been tried plenty of times too. The price tag stays at ten. But there are still only ten loaves, and now two hundred coins chasing them.",
+    "So the bread's gone by breakfast. The shelves are empty by noon. And whatever's left gets sold out the back door, for about thirty.",
+    "Because a price isn't only a number, it's information. It tells everyone how scarce something is. Banning it from moving is a bit like taping over your fuel gauge. The tank doesn't get any fuller."
    ]
   },
   {
@@ -352,10 +352,10 @@
     "illus": true
    },
    "beats": [
-    "And here is where it becomes dangerous. Humans learn.",
-    "If the islanders expect me to print again tomorrow, holding coins is a losing game. So they spend them the moment they get them.",
-    "Money starts moving faster, which pushes prices up even more, which makes people spend even faster. The price stops climbing, and starts accelerating.",
-    "You have a word for this. Hyperinflation."
+    "And this next part is where it gets properly dangerous. People aren't stupid.",
+    "If the islanders figure we'll print again tomorrow, then holding on to coins makes no sense. So they spend them the minute they get them.",
+    "Which means money starts changing hands faster, which pushes prices up more, which makes people spend even faster. At some point the price stops climbing, and starts accelerating.",
+    "And there's a name for that. Hyperinflation."
    ]
   },
   {
@@ -401,10 +401,10 @@
     ]
    },
    "beats": [
-    "Germany, nineteen twenty-three. The government owed enormous debts after the First World War, and it paid its bills by printing marks.",
-    "At the end of nineteen twenty-two, a loaf of bread in Berlin cost about one hundred and sixty marks.",
-    "One year later, the same loaf cost around two hundred billion.",
-    "Workers were paid twice a day, and ran to the shops before the prices changed. One American dollar was worth more than four trillion marks. People burned banknotes in the stove, because the paper was cheaper than firewood."
+    "Germany, nineteen twenty-three. The government owes huge debts from the First World War, and it's been covering its bills by printing marks.",
+    "At the end of nineteen twenty-two, a loaf of bread in Berlin costs about a hundred and sixty marks.",
+    "A year later, that same loaf is around two hundred billion.",
+    "Workers were getting paid twice a day, and sprinting to the shops before prices changed again. One US dollar was worth over four trillion marks. People were burning banknotes in the stove, because the paper was cheaper than firewood."
    ]
   },
   {
@@ -435,11 +435,11 @@
     ]
    },
    "beats": [
-    "Zimbabwe, two thousand and eight. Farm output had collapsed, and the government printed money to cover its spending.",
-    "At the peak, one economist estimated that prices were doubling roughly every twenty-four hours.",
-    "The central bank printed a note worth one hundred trillion dollars. Soon after, people simply refused to use the currency at all.",
-    "And the all-time record belongs to Hungary, in nineteen forty-six, where prices doubled about every fifteen hours.",
-    "Different countries, different centuries, same pattern. The stuff was shrinking, and the money was multiplying."
+    "Zimbabwe, two thousand eight. Farm output has collapsed, and the government's printing money to cover what it spends.",
+    "At the worst point, one economist estimated prices were doubling roughly every twenty-four hours.",
+    "The central bank ended up printing a hundred trillion dollar note. Not long after, people just stopped accepting the currency altogether.",
+    "And that's not even the record. That goes to Hungary, in nineteen forty-six, where prices were doubling about every fifteen hours.",
+    "Different countries, different decades, but it's kind of the same story each time. There was less stuff being made, and a lot more money being printed."
    ]
   },
   {
@@ -449,7 +449,7 @@
     "t": "But Wait..."
    },
    "beats": [
-    "Part four. But wait. Because my data contains something confusing."
+    "Part four. But hang on. Because there's a pretty big hole in this story."
    ]
   },
   {
@@ -540,8 +540,8 @@
     ]
    },
    "beats": [
-    "After the financial crisis of two thousand eight, the central bank of the United States created trillions of new dollars. And for the next ten years, inflation stayed low.",
-    "So is the island wrong? No. The island had a hidden assumption. The bakery was already baking as much as it could."
+    "After the two thousand eight financial crisis, the US central bank created trillions of new dollars. And then for about ten years, inflation stayed low. Really low.",
+    "So is the island just wrong? I don't think so. But it was quietly assuming something, which is that the bakery was already flat out."
    ]
   },
   {
@@ -589,10 +589,10 @@
     ]
    },
    "beats": [
-    "Imagine instead that half the ovens are cold, and half the bakers are unemployed, because nobody has coins to spend.",
-    "Now, new money does something useful. People buy more bread. The baker lights the cold ovens, hires workers, and bakes twenty loaves.",
-    "The money doubled, and the bread doubled too. The price barely moves.",
-    "Also, much of that new money after two thousand eight never reached the bakery at all. It sat inside banks as reserves, instead of chasing bread."
+    "So picture it differently. Half the ovens are cold, and half the bakers are out of work, because nobody's got coins to spend.",
+    "Now new money actually helps. People buy more bread, the baker fires up the cold ovens, hires people back, and ends up making twenty loaves.",
+    "The money doubled, but so did the bread. So the price barely moves.",
+    "The other thing is, a lot of that new money after two thousand eight never really made it to the bakery. It mostly sat in banks, as reserves. Now, that's a simplification, but it's roughly what happened."
    ]
   },
   {
@@ -676,10 +676,10 @@
     ]
    },
    "beats": [
-    "Then came two thousand twenty. This time, new money went directly into people's bank accounts, while factories, ports and shops were shut.",
-    "In two years, the amount of money in the American economy grew by roughly forty percent. More coins, fewer loaves.",
-    "By the middle of two thousand twenty-two, prices were rising about nine percent a year, the fastest in four decades.",
-    "Economists still argue about how much of the blame belongs to the money, and how much to broken supply chains and energy prices. But the island would not have been surprised."
+    "Then twenty twenty comes along. And this time the money goes straight into people's bank accounts, while factories, ports and shops are shut.",
+    "Over about two years, the amount of money in the US economy grew by roughly forty percent. So more coins, and fewer loaves.",
+    "By mid twenty twenty-two, prices were rising about nine percent a year, which was the fastest in forty years.",
+    "To be fair, economists still argue about how much of that was the money, and how much was supply chains and energy prices. Probably some of each. But our islanders wouldn't have been shocked."
    ]
   },
   {
@@ -689,7 +689,7 @@
     "t": "The Rule"
    },
    "beats": [
-    "Part five. So what is the rule?"
+    "Part five. So what's the actual rule?"
    ]
   },
   {
@@ -721,9 +721,9 @@
     ]
    },
    "beats": [
-    "Here is my best summary, as a robot. New money is safe when it wakes up idle ovens. It is dangerous when the ovens are already full.",
-    "Print faster than the economy can make things, and you do not get richer. You just get bigger numbers on the price tags.",
-    "This is why most countries took the print button away from politicians, and gave it to a central bank, whose main job is to keep prices steady. It is a lock on the machine."
+    "Here's roughly how I think about it. New money is mostly fine when there are idle ovens it can wake up. It's a problem when the ovens are already full.",
+    "If you print faster than the economy can actually make things, you don't end up richer. You end up with bigger numbers on the price tags.",
+    "And that's pretty much why most countries took the print button away from politicians, and handed it to a central bank, whose main job is keeping prices steady. It's basically a lock on the machine."
    ]
   },
   {
@@ -753,9 +753,9 @@
     ]
    },
    "beats": [
-    "And here is a detail that surprised me. Most central banks do create a little new money every year, on purpose.",
-    "They aim for prices to rise by about two percent a year.",
-    "Enough to keep people spending and lending. Not enough to send anyone shopping with a wheelbarrow."
+    "One thing that surprised me, though. Most central banks do create a bit of new money every year, on purpose.",
+    "They're aiming for prices to go up by about two percent a year.",
+    "The idea is, that's enough to keep people spending and lending, without anybody needing a wheelbarrow."
    ]
   },
   {
@@ -783,16 +783,16 @@
       "c": "#7be495"
      },
      {
-      "t": "Money just keeps score.",
+      "t": "Money just keeps count.",
       "at": 2,
       "c": "#6fefff"
      }
     ]
    },
    "beats": [
-    "So, can a country print its way to being rich? No. Wealth is the bread. The houses, the medicine, the electricity. The things people can actually make and do.",
-    "The only way an island gets richer is by baking more, or baking better. More skills, better tools, new ideas.",
-    "Money just keeps score."
+    "So can a country print its way to being rich? No. The wealth is the bread. And the houses, the medicine, the electricity, all the stuff people can actually make and do.",
+    "The only way the island really gets richer is by baking more, or baking better. So, skills, tools, new ideas.",
+    "The money's just how we keep count."
    ]
   },
   {
@@ -800,7 +800,7 @@
    "p": {
     "lines": [
      {
-      "t": "You cannot print bread.",
+      "t": "You can't print bread.",
       "at": 0,
       "c": "#ffd95e"
      },
@@ -818,16 +818,16 @@
       "at": 1
      },
      {
-      "t": "Subscribe to follow the investigation",
+      "t": "Subscribe for the next one",
       "at": 2,
       "c": "#ff8fa3"
      }
     ]
    },
    "beats": [
-    "I think I understand it now. You cannot print bread.",
-    "But I have a new question. If printing money is so dangerous, why do your governments borrow trillions of it instead? And who are they even borrowing from?",
-    "That is my next investigation. Subscribe, if you want to see what a robot makes of it. This was Pixel. Thank you for explaining yourselves."
+    "So that's the answer, as far as I can tell. You can't print bread.",
+    "Which raises another question, though. If printing is this risky, why do governments borrow trillions instead? And who exactly are they borrowing it from?",
+    "That's the next video. If this one was useful, subscribe so you don't miss it. Thanks for watching."
    ]
   }
  ]

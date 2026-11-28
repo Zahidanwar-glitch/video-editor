@@ -1,255 +1,255 @@
 1
-00:00:00,600 --> 00:00:02,274
-Humans, I have a question.
+00:00:00,600 --> 00:00:03,305
+Okay, so here's something that bugged me for years.
 
 2
-00:00:02,724 --> 00:00:09,144
-You work forty hours a week for little pieces of paper. And your governments own the machines that print the paper.
+00:00:03,725 --> 00:00:10,368
+Most of us work forty-odd hours a week for money. And the government literally owns the machine that prints it.
 
 3
-00:00:09,594 --> 00:00:15,757
-So why doesn't anyone just press the button? Print enough for everybody, and nobody is poor, ever again.
+00:00:10,788 --> 00:00:16,667
+So why doesn't somebody just press the button? Print a pile for everybody, and poverty's done. Right?
 
 4
-00:00:16,557 --> 00:00:20,432
-I'm Pixel. I'm a robot, and I'm trying to understand your money.
+00:00:17,437 --> 00:00:21,368
+Well, it turns out people have tried this. Quite a few times, actually.
 
 5
-00:00:20,882 --> 00:00:30,026
-I looked into this idea. It has been tried, many times. And it keeps ending the same way, with people carrying their wages home in a wheelbarrow.
+00:00:21,788 --> 00:00:30,466
+And it tends to end the same way, with somebody pushing their wages home in a wheelbarrow. That's not a figure of speech, by the way. We'll get to it.
 
 6
-00:00:30,476 --> 00:00:34,743
-To see why, we need to build a tiny economy. Let's use an island.
+00:00:30,886 --> 00:00:38,385
+But to see why it goes wrong, I think it's easier to shrink the whole economy down to something tiny. So let's build an island.
 
 7
-00:00:35,543 --> 00:00:37,020
+00:00:39,155 --> 00:00:40,598
 Part one. The island.
 
 8
-00:00:37,820 --> 00:00:43,907
-Ten people live here. Together, they own one hundred coins. That is all the money that exists.
+00:00:41,368 --> 00:00:47,171
+So, ten people live here. Between them they've got a hundred coins, and that's all the money there is.
 
 9
-00:00:44,357 --> 00:00:50,048
-There is one bakery, and it bakes ten loaves of bread a day. That is all the stuff that exists.
+00:00:47,591 --> 00:00:54,310
+There's one bakery, and it turns out ten loaves a day. For our purposes, that's the entire economy. Bread.
 
 10
-00:00:50,498 --> 00:00:58,456
-A hundred coins chasing ten loaves. So a loaf settles at about ten coins. Everybody eats. Everybody is calm.
+00:00:54,730 --> 00:01:02,404
+A hundred coins, ten loaves. So a loaf ends up costing about ten coins, everybody eats, and nobody's complaining.
 
 11
-00:00:59,256 --> 00:01:06,903
-Now I do something generous. Overnight, I print one hundred new coins and hand them out. Everyone's money just doubled.
+00:01:03,174 --> 00:01:10,257
+Now let's be generous. Overnight, we print another hundred coins and hand them out. Everybody's money just doubled.
 
 12
-00:01:07,353 --> 00:01:13,400
-The islanders wake up feeling rich. They all run to the bakery, to buy two loaves instead of one.
+00:01:10,677 --> 00:01:17,453
+And people wake up feeling pretty great about it. They head straight to the bakery, because now they can afford two loaves.
 
 13
-00:01:13,850 --> 00:01:17,407
-But the baker still has ten loaves. Not twenty. Ten.
+00:01:17,873 --> 00:01:22,339
+Except the baker still only has ten. She didn't get a second oven overnight.
 
 14
-00:01:17,857 --> 00:01:25,834
-So she does what any sensible baker would do with a line out the door. She raises the price. A loaf now costs twenty coins.
+00:01:22,759 --> 00:01:30,669
+So with a queue out the door and everyone waving coins at her, she does the obvious thing, and puts the price up. Twenty coins a loaf.
 
 15
-00:01:26,634 --> 00:01:30,741
-Look at what actually changed. The money doubled. The bread did not.
+00:01:31,439 --> 00:01:35,816
+So look at what actually changed here. The money doubled. The bread didn't.
 
 16
-00:01:31,191 --> 00:01:39,747
-Everyone holds twice as many coins, and each coin buys exactly half as much. Nobody is richer. The numbers just got bigger.
+00:01:36,236 --> 00:01:44,494
+Everybody's got twice the coins, and each coin buys about half as much. Nobody's actually better off. The numbers just got bigger.
 
 17
-00:01:40,197 --> 00:01:49,390
-This is the first thing I learned about your money. Money is not wealth. Money is a ticket for claiming wealth. And printing tickets does not bake bread.
+00:01:44,914 --> 00:01:56,169
+And I think this is the bit that trips people up. Money isn't the wealth. It's more like a ticket you swap for the wealth. And you can print as many tickets as you like, it doesn't bake any more bread.
 
 18
-00:01:50,190 --> 00:01:51,954
+00:01:56,939 --> 00:01:58,632
 Part two. It gets worse.
 
 19
-00:01:52,754 --> 00:02:03,743
-Doubling the money did not hurt everyone equally. Meet Granny. She saved fifty coins over her whole life. Yesterday, that was five loaves. Today, it is two and a half.
+00:01:59,402 --> 00:02:10,087
+Now, that doubling didn't hit everyone the same way. Take Granny. She's saved fifty coins over her whole life, which yesterday was five loaves. Today it's two and a half.
 
 20
-00:02:04,193 --> 00:02:11,677
-I never took a single coin from her. But I took half of her bread. Printing money is a quiet tax on everyone who saved.
+00:02:10,507 --> 00:02:20,516
+Nobody took a coin off her. But half of what her savings could buy is just gone. That's why economists sometimes call inflation a hidden tax on savers.
 
 21
-00:02:12,127 --> 00:02:23,599
-And the new coins do not land on everyone at once. Whoever gets them first, spends them at the old prices. Whoever gets them last, faces the new prices with the old wages.
+00:02:20,936 --> 00:02:34,520
+There's also a timing thing. The new coins don't land in everyone's pocket at once. Whoever gets them first, spends them at the old prices. Whoever gets them last, is stuck paying the new prices on the old wage.
 
 22
-00:02:24,049 --> 00:02:39,132
-People with debts actually come out ahead, because the coins they owe are now worth less. So printing does not create wealth. It moves it, from savers to borrowers. And the biggest borrower on any island is usually the government.
+00:02:34,940 --> 00:02:50,422
+And if you owe money, you actually come out ahead, because the coins you owe are worth less now. So printing doesn't really create wealth. It mostly shuffles it, from savers over to borrowers. And the biggest borrower around is usually the government.
 
 23
-00:02:39,932 --> 00:02:46,672
-Some humans suggest a fix. What if the government simply orders the baker to keep the price at ten coins?
+00:02:51,192 --> 00:02:57,676
+Okay, so the obvious fix. What if the government just tells the baker she's not allowed to raise the price?
 
 24
-00:02:47,122 --> 00:02:55,666
-Many rulers have tried that too. The price tag stays at ten. But there are still only ten loaves, and two hundred coins hunting for them.
+00:02:58,096 --> 00:03:06,907
+This has been tried plenty of times too. The price tag stays at ten. But there are still only ten loaves, and now two hundred coins chasing them.
 
 25
-00:02:56,116 --> 00:03:04,629
-The bread sells out by breakfast. The shelves are empty by noon. And the loaves that are left get sold out the back door, for thirty.
+00:03:07,327 --> 00:03:15,492
+So the bread's gone by breakfast. The shelves are empty by noon. And whatever's left gets sold out the back door, for about thirty.
 
 26
-00:03:05,079 --> 00:03:13,913
-A price is not just a number. It is a signal, telling the island how scarce something is. Covering the fuel gauge does not fill the tank.
+00:03:15,912 --> 00:03:28,146
+Because a price isn't only a number, it's information. It tells everyone how scarce something is. Banning it from moving is a bit like taping over your fuel gauge. The tank doesn't get any fuller.
 
 27
-00:03:14,713 --> 00:03:17,848
-And here is where it becomes dangerous. Humans learn.
+00:03:28,916 --> 00:03:33,266
+And this next part is where it gets properly dangerous. People aren't stupid.
 
 28
-00:03:18,298 --> 00:03:26,113
-If the islanders expect me to print again tomorrow, holding coins is a losing game. So they spend them the moment they get them.
+00:03:33,686 --> 00:03:41,702
+If the islanders figure we'll print again tomorrow, then holding on to coins makes no sense. So they spend them the minute they get them.
 
 29
-00:03:26,563 --> 00:03:36,578
-Money starts moving faster, which pushes prices up even more, which makes people spend even faster. The price stops climbing, and starts accelerating.
+00:03:42,122 --> 00:03:53,318
+Which means money starts changing hands faster, which pushes prices up more, which makes people spend even faster. At some point the price stops climbing, and starts accelerating.
 
 30
-00:03:37,028 --> 00:03:39,598
-You have a word for this. Hyperinflation.
+00:03:53,738 --> 00:03:56,241
+And there's a name for that. Hyperinflation.
 
 31
-00:03:40,398 --> 00:03:42,280
+00:03:57,011 --> 00:03:58,881
 Part three. This really happened.
 
 32
-00:03:43,080 --> 00:03:51,462
-Germany, nineteen twenty-three. The government owed enormous debts after the First World War, and it paid its bills by printing marks.
+00:03:59,651 --> 00:04:08,076
+Germany, nineteen twenty-three. The government owes huge debts from the First World War, and it's been covering its bills by printing marks.
 
 33
-00:03:51,912 --> 00:03:58,119
-At the end of nineteen twenty-two, a loaf of bread in Berlin cost about one hundred and sixty marks.
+00:04:08,496 --> 00:04:14,678
+At the end of nineteen twenty-two, a loaf of bread in Berlin costs about a hundred and sixty marks.
 
 34
-00:03:58,569 --> 00:04:02,045
-One year later, the same loaf cost around two hundred billion.
+00:04:15,098 --> 00:04:18,374
+A year later, that same loaf is around two hundred billion.
 
 35
-00:04:02,495 --> 00:04:16,826
-Workers were paid twice a day, and ran to the shops before the prices changed. One American dollar was worth more than four trillion marks. People burned banknotes in the stove, because the paper was cheaper than firewood.
+00:04:18,794 --> 00:04:33,677
+Workers were getting paid twice a day, and sprinting to the shops before prices changed again. One US dollar was worth over four trillion marks. People were burning banknotes in the stove, because the paper was cheaper than firewood.
 
 36
-00:04:17,626 --> 00:04:24,889
-Zimbabwe, two thousand and eight. Farm output had collapsed, and the government printed money to cover its spending.
+00:04:34,447 --> 00:04:41,465
+Zimbabwe, two thousand eight. Farm output has collapsed, and the government's printing money to cover what it spends.
 
 37
-00:04:25,339 --> 00:04:31,295
-At the peak, one economist estimated that prices were doubling roughly every twenty-four hours.
+00:04:41,885 --> 00:04:48,089
+At the worst point, one economist estimated prices were doubling roughly every twenty-four hours.
 
 38
-00:04:31,745 --> 00:04:39,977
-The central bank printed a note worth one hundred trillion dollars. Soon after, people simply refused to use the currency at all.
+00:04:48,509 --> 00:04:56,767
+The central bank ended up printing a hundred trillion dollar note. Not long after, people just stopped accepting the currency altogether.
 
 39
-00:04:40,427 --> 00:04:47,735
-And the all-time record belongs to Hungary, in nineteen forty-six, where prices doubled about every fifteen hours.
+00:04:57,187 --> 00:05:04,797
+And that's not even the record. That goes to Hungary, in nineteen forty-six, where prices were doubling about every fifteen hours.
 
 40
-00:04:48,185 --> 00:04:54,608
-Different countries, different centuries, same pattern. The stuff was shrinking, and the money was multiplying.
+00:05:05,217 --> 00:05:13,595
+Different countries, different decades, but it's kind of the same story each time. There was less stuff being made, and a lot more money being printed.
 
 41
-00:04:55,408 --> 00:04:59,774
-Part four. But wait. Because my data contains something confusing.
+00:05:14,365 --> 00:05:18,385
+Part four. But hang on. Because there's a pretty big hole in this story.
 
 42
-00:05:00,574 --> 00:05:11,456
-After the financial crisis of two thousand eight, the central bank of the United States created trillions of new dollars. And for the next ten years, inflation stayed low.
+00:05:19,155 --> 00:05:30,393
+After the two thousand eight financial crisis, the US central bank created trillions of new dollars. And then for about ten years, inflation stayed low. Really low.
 
 43
-00:05:11,906 --> 00:05:19,461
-So is the island wrong? No. The island had a hidden assumption. The bakery was already baking as much as it could.
+00:05:30,813 --> 00:05:38,870
+So is the island just wrong? I don't think so. But it was quietly assuming something, which is that the bakery was already flat out.
 
 44
-00:05:20,261 --> 00:05:28,112
-Imagine instead that half the ovens are cold, and half the bakers are unemployed, because nobody has coins to spend.
+00:05:39,640 --> 00:05:47,653
+So picture it differently. Half the ovens are cold, and half the bakers are out of work, because nobody's got coins to spend.
 
 45
-00:05:28,562 --> 00:05:37,288
-Now, new money does something useful. People buy more bread. The baker lights the cold ovens, hires workers, and bakes twenty loaves.
+00:05:48,073 --> 00:05:57,169
+Now new money actually helps. People buy more bread, the baker fires up the cold ovens, hires people back, and ends up making twenty loaves.
 
 46
-00:05:37,738 --> 00:05:41,800
-The money doubled, and the bread doubled too. The price barely moves.
+00:05:57,589 --> 00:06:01,412
+The money doubled, but so did the bread. So the price barely moves.
 
 47
-00:05:42,250 --> 00:05:51,859
-Also, much of that new money after two thousand eight never reached the bakery at all. It sat inside banks as reserves, instead of chasing bread.
+00:06:01,832 --> 00:06:14,491
+The other thing is, a lot of that new money after two thousand eight never really made it to the bakery. It mostly sat in banks, as reserves. Now, that's a simplification, but it's roughly what happened.
 
 48
-00:05:52,659 --> 00:06:01,450
-Then came two thousand twenty. This time, new money went directly into people's bank accounts, while factories, ports and shops were shut.
+00:06:15,261 --> 00:06:23,766
+Then twenty twenty comes along. And this time the money goes straight into people's bank accounts, while factories, ports and shops are shut.
 
 49
-00:06:01,900 --> 00:06:09,409
-In two years, the amount of money in the American economy grew by roughly forty percent. More coins, fewer loaves.
+00:06:24,186 --> 00:06:32,351
+Over about two years, the amount of money in the US economy grew by roughly forty percent. So more coins, and fewer loaves.
 
 50
-00:06:09,859 --> 00:06:17,113
-By the middle of two thousand twenty-two, prices were rising about nine percent a year, the fastest in four decades.
+00:06:32,771 --> 00:06:39,702
+By mid twenty twenty-two, prices were rising about nine percent a year, which was the fastest in forty years.
 
 51
-00:06:17,563 --> 00:06:28,439
-Economists still argue about how much of the blame belongs to the money, and how much to broken supply chains and energy prices. But the island would not have been surprised.
+00:06:40,122 --> 00:06:51,623
+To be fair, economists still argue about how much of that was the money, and how much was supply chains and energy prices. Probably some of each. But our islanders wouldn't have been shocked.
 
 52
-00:06:29,239 --> 00:06:31,217
-Part five. So what is the rule?
+00:06:52,393 --> 00:06:54,582
+Part five. So what's the actual rule?
 
 53
-00:06:32,017 --> 00:06:40,778
-Here is my best summary, as a robot. New money is safe when it wakes up idle ovens. It is dangerous when the ovens are already full.
+00:06:55,352 --> 00:07:04,692
+Here's roughly how I think about it. New money is mostly fine when there are idle ovens it can wake up. It's a problem when the ovens are already full.
 
 54
-00:06:41,228 --> 00:06:48,419
-Print faster than the economy can make things, and you do not get richer. You just get bigger numbers on the price tags.
+00:07:05,112 --> 00:07:12,983
+If you print faster than the economy can actually make things, you don't end up richer. You end up with bigger numbers on the price tags.
 
 55
-00:06:48,869 --> 00:06:59,894
-This is why most countries took the print button away from politicians, and gave it to a central bank, whose main job is to keep prices steady. It is a lock on the machine.
+00:07:13,403 --> 00:07:25,641
+And that's pretty much why most countries took the print button away from politicians, and handed it to a central bank, whose main job is keeping prices steady. It's basically a lock on the machine.
 
 56
-00:07:00,694 --> 00:07:07,704
-And here is a detail that surprised me. Most central banks do create a little new money every year, on purpose.
+00:07:26,411 --> 00:07:32,886
+One thing that surprised me, though. Most central banks do create a bit of new money every year, on purpose.
 
 57
-00:07:08,154 --> 00:07:11,642
-They aim for prices to rise by about two percent a year.
+00:07:33,306 --> 00:07:36,799
+They're aiming for prices to go up by about two percent a year.
 
 58
-00:07:12,092 --> 00:07:17,887
-Enough to keep people spending and lending. Not enough to send anyone shopping with a wheelbarrow.
+00:07:37,219 --> 00:07:43,307
+The idea is, that's enough to keep people spending and lending, without anybody needing a wheelbarrow.
 
 59
-00:07:18,687 --> 00:07:29,281
-So, can a country print its way to being rich? No. Wealth is the bread. The houses, the medicine, the electricity. The things people can actually make and do.
+00:07:44,077 --> 00:07:54,812
+So can a country print its way to being rich? No. The wealth is the bread. And the houses, the medicine, the electricity, all the stuff people can actually make and do.
 
 60
-00:07:29,731 --> 00:07:37,397
-The only way an island gets richer is by baking more, or baking better. More skills, better tools, new ideas.
+00:07:55,232 --> 00:08:02,794
+The only way the island really gets richer is by baking more, or baking better. So, skills, tools, new ideas.
 
 61
-00:07:37,847 --> 00:07:39,236
-Money just keeps score.
+00:08:03,214 --> 00:08:05,076
+The money's just how we keep count.
 
 62
-00:07:40,036 --> 00:07:43,029
-I think I understand it now. You cannot print bread.
+00:08:05,846 --> 00:08:09,415
+So that's the answer, as far as I can tell. You can't print bread.
 
 63
-00:07:43,479 --> 00:07:52,802
-But I have a new question. If printing money is so dangerous, why do your governments borrow trillions of it instead? And who are they even borrowing from?
+00:08:09,835 --> 00:08:19,247
+Which raises another question, though. If printing is this risky, why do governments borrow trillions instead? And who exactly are they borrowing it from?
 
 64
-00:07:53,252 --> 00:08:02,352
-That is my next investigation. Subscribe, if you want to see what a robot makes of it. This was Pixel. Thank you for explaining yourselves.
+00:08:19,667 --> 00:08:25,468
+That's the next video. If this one was useful, subscribe so you don't miss it. Thanks for watching.
