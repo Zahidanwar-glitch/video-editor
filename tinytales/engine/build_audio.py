@@ -47,6 +47,9 @@ sfx = np.zeros(N)
 for s in shots[1:]:  # soft whoosh at each shot change
     w = rs.randn(int(0.5 * SR)); w = np.convolve(w, np.ones(80) / 80, 'same') * np.sin(np.pi * np.arange(len(w)) / len(w)) ** 2
     i = int((s['start'] - 0.1) * SR); sfx[i:i + len(w)] += w[:N - i] * 0.25
+if E.get('ticks'):  # soft marker tap at the start of each narrated line
+    for at, a in parts:
+        tk = rs.randn(int(0.05 * SR)) * np.exp(-np.arange(int(0.05 * SR)) / (0.008 * SR)); i = int((at - 0.05) * SR); sfx[i:i + len(tk)] += tk * 0.06
 mix = voice * 0.9 + music * 0.9 + sfx
 T = np.arange(N) / SR; mix *= np.minimum(1, T / 0.5) * np.minimum(1, (total - T) / 1.5)
 mix = mix / np.abs(mix).max() * 0.9

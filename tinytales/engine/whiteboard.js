@@ -7,6 +7,7 @@ window.READY = Promise.all([fetch('../../engine/vendor/countries-110m.json').the
   // order rings west to east so the map draws like a hand moving across the board
   WORLD.rings = []; WORLD.forEach(f => { const polys = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates; polys.forEach(p => WORLD.rings.push({ pts: p[0], name: f.properties.name, x: Math.min(...p[0].map(q => q[0])) })); });
   WORLD.rings.sort((p, q) => p.x - q.x);
+  window.REGION10 = topojson.feature(b, b.objects.countries).features; REGION10.forEach(f => (f.bounds = d3.geoBounds(f)));
   const box = [[91, -8], [114, 13]];
   REGION = topojson.feature(b, b.objects.countries).features.filter(f => { const [[x0, y0], [x1, y1]] = d3.geoBounds(f); return x1 > box[0][0] && x0 < box[1][0] && y1 > box[0][1] && y0 < box[1][1]; });
   const proj = d3.geoMercator().fitExtent([[-60, -40], [W + 60, H + 40]], { type: 'MultiPoint', coordinates: box }), path = d3.geoPath(proj);
@@ -83,6 +84,80 @@ SCENES.strait = (ctx, lt, shot, gt) => {
   const w = P([105.6, -2.2]); tag(w[0] - 26, w[1] - 70, 500, 170, m(2) + 0.4); write(ctx, 'Singapore:', w[0], w[1], 66, RED, lt, m(2) + 0.6, { font: 'Permanent Marker' }); write(ctx, 'right at the exit', w[0], w[1] + 70, 60, RED, lt, m(2) + 1.2); arrow(ctx, [w[0] + 40, w[1] - 70], [S.sg[0] + 40, S.sg[1] + 50], RED, seg(lt, m(2) + 1.0, m(2) + 1.6));
   ctx.restore();
 };
+
+// ---------- General scenes for full episodes ----------
+const COL = { red: RED, blue: BLUE, green: GREEN, ink: INK };
+const col = c => COL[c] || c || INK;
+function tagBox(ctx, x, y, w, h, k) { if (k <= 0) return; ctx.save(); ctx.globalAlpha = clamp(k); ctx.shadowColor = 'rgba(40,40,60,0.25)'; ctx.shadowBlur = 18; ctx.shadowOffsetY = 6; ctx.fillStyle = '#fffdf2'; ctx.fillRect(x, y, w, h); ctx.restore(); }
+function textW(ctx, s, size, font) { ctx.save(); ctx.font = `400 ${size}px "${font}"`; const w = ctx.measureText(s).width; ctx.restore(); return w; }
+const MAPS = {};
+function mapFor(shot) {
+  const key = JSON.stringify(shot.p.box); if (MAPS[key]) return MAPS[key];
+  const box = shot.p.box, feats = REGION10.filter(f => { const [[x0, y0], [x1, y1]] = f.bounds; return x1 > box[0][0] && x0 < box[1][0] && y1 > box[0][1] && y0 < box[1][1] && x1 - x0 < 300; });
+  const proj = d3.geoMercator().fitExtent([[-40, -30], [W + 40, H + 30]], { type: 'MultiPoint', coordinates: box }), path = d3.geoPath(proj);
+  return (MAPS[key] = { proj, land: new Path2D(path({ type: 'FeatureCollection', features: feats })) });
+}
+SCENES.map = (ctx, lt, shot, gt) => {
+  board(ctx, gt); const M = mapFor(shot), p = shot.p, k = ease(clamp(lt / shot.dur)), zs = lerp(p.zoom[0], p.zoom[1], k), P = c => M.proj(c);
+  ctx.save(); ctx.translate(W / 2, H / 2); ctx.scale(zs, zs); ctx.translate(-W / 2, -H / 2);
+  ctx.fillStyle = '#efece0'; ctx.fill(M.land); ctx.strokeStyle = INK; ctx.lineWidth = 3.5; ctx.lineJoin = 'round'; ctx.stroke(M.land);
+  const later = [];
+  p.items.forEach((it, idx) => { const at = mk(shot, it.at) + 0.3 + (it.d || 0); if (lt < at) return; const c = col(it.c);
+    if (it.k === 'route') { const pts = []; for (let i = 0; i < it.pts.length - 1; i++) for (let j = 0; j < 16; j++) pts.push(P([lerp(it.pts[i][0], it.pts[i + 1][0], j / 16), lerp(it.pts[i][1], it.pts[i + 1][1], j / 16)])); pts.push(P(it.pts[it.pts.length - 1]));
+      if (it.hl) { ctx.globalAlpha = 0.3; stroke(ctx, pts.slice(Math.floor(it.hl[0] * pts.length), Math.floor(it.hl[1] * pts.length)), BLUE, 46, seg(lt, at, at + 1.2)); ctx.globalAlpha = 1; }
+      if (!it.ships) { ctx.globalAlpha = 0.75; stroke(ctx, pts, c, it.w || 8, seg(lt, at, at + 1.6)); ctx.globalAlpha = 1; return; }
+      ctx.save(); ctx.setLineDash([14, 16]); ctx.globalAlpha = 0.55; stroke(ctx, pts, INK, 4, seg(lt, at, at + 2)); ctx.restore();
+      for (let i = 0; i < it.ships; i++) { const raw = (lt - at) * (it.speed || 0.05) + i / it.ships, u = raw % 1; if (raw < 1 && u < i / it.ships) continue; const f = u * (pts.length - 2), a = pts[Math.floor(f)], b = pts[Math.floor(f) + 1];
+        ctx.save(); ctx.translate(lerp(a[0], b[0], f % 1), lerp(a[1], b[1], f % 1)); ctx.rotate(Math.atan2(b[1] - a[1], b[0] - a[0])); ctx.scale(1.6, 1.6); ctx.fillStyle = INK; ctx.beginPath(); ctx.moveTo(-17, -6); ctx.lineTo(13, -6); ctx.lineTo(20, 0); ctx.lineTo(13, 6); ctx.lineTo(-17, 6); ctx.closePath(); ctx.fill(); ctx.fillStyle = [RED, BLUE, GREEN, '#e0a030'][i % 4]; ctx.fillRect(-12, -4, 18, 8); ctx.restore(); } }
+    else later.push([it, at, c]); });
+  later.forEach(([it, at, c]) => { const font = it.font === 'm' ? 'Permanent Marker' : 'Patrick Hand', size = it.size || 52;
+    if (it.k === 'label') { const q = P(it.ll); if (it.tag) tagBox(ctx, q[0] - 22, q[1] - size * 0.95, textW(ctx, it.t, size, font) + 44, size * 1.4, (lt - at + 0.15) / 0.25); write(ctx, it.t, q[0], q[1], size, c, lt, at, { font }); }
+    else if (it.k === 'circle') { const q = P(it.ll); ctx.fillStyle = RED; ctx.beginPath(); ctx.arc(q[0], q[1], 11, 0, 7); ctx.fill(); stroke(ctx, ring(q[0], q[1], it.r, it.r * 0.82), RED, 7, seg(lt, at, at + 0.7)); }
+    else if (it.k === 'arrow') arrow(ctx, P(it.from), P(it.to), c, seg(lt, at, at + 0.6));
+    else if (it.k === 'pin') { const q = P(it.ll), tx = q[0] + it.dx, ty = q[1] + it.dy, w = textW(ctx, it.t, 52, 'Patrick Hand'); ctx.fillStyle = c; ctx.beginPath(); ctx.arc(q[0], q[1], 13 * clamp((lt - at) / 0.2), 0, 7); ctx.fill(); stroke(ctx, ring(q[0], q[1], 40, 34), c, 6, seg(lt, at + 0.1, at + 0.7));
+      tagBox(ctx, tx - 22, ty - 50, w + 44, 74, (lt - at - 0.3) / 0.25); write(ctx, it.t, tx, ty, 52, c, lt, at + 0.4); arrow(ctx, [tx + (it.dx < 0 ? w + 10 : -10), ty + (it.dy > 0 ? -50 : 20)], [q[0] + (it.dx < 0 ? -34 : 34), q[1] + (it.dy > 0 ? 34 : -34)], c, seg(lt, at + 0.6, at + 1.1)); } });
+  ctx.restore();
+};
+// simple line-art doodles that draw themselves
+function doodle(ctx, name, x, y, s, k, gt) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const L = (pts, c = INK, w = 7, a = 0, b = 1) => stroke(ctx, pts, c, w, seg(k, a, b));
+  if (name.startsWith('figure')) { const mood = name.split('_')[1] || 'calm', bob = Math.sin(gt * 2.2) * 3; ctx.translate(0, bob);
+    L(ring(0, -250, 62, 62, 0.02), INK, 8, 0, 0.3); L([[0, -188], [0, -40]], INK, 8, 0.25, 0.45); L([[0, -40], [-50, 70 - bob]], INK, 8, 0.4, 0.55); L([[0, -40], [50, 70 - bob]], INK, 8, 0.5, 0.65);
+    if (mood === 'happy') { L([[0, -150], [-70, -210 + Math.sin(gt * 6) * 14]], INK, 8, 0.6, 0.75); L([[0, -150], [70, -210 - Math.sin(gt * 6) * 14]], INK, 8, 0.7, 0.85); } else { L([[0, -150], [-58, -80]], INK, 8, 0.6, 0.75); L([[0, -150], [58, -80]], INK, 8, 0.7, 0.85); }
+    if (k > 0.85) { ctx.fillStyle = INK; for (const ex of [-22, 22]) { ctx.beginPath(); ctx.arc(ex, -262, 7, 0, 7); ctx.fill(); } ctx.strokeStyle = INK; ctx.lineWidth = 7; ctx.lineCap = 'round'; ctx.beginPath(); if (mood === 'sad') ctx.arc(0, -212, 22, 1.15 * Math.PI, 1.85 * Math.PI); else if (mood === 'happy') ctx.arc(0, -240, 24, 0.15 * Math.PI, 0.85 * Math.PI); else { ctx.moveTo(-16, -226); ctx.lineTo(16, -226); } ctx.stroke(); } }
+  else if (name === 'factory') { L([[-190, 70], [-190, -90], [-110, -150], [-110, -90], [-30, -150], [-30, -90], [50, -150], [50, 70], [-190, 70]], INK, 8, 0, 0.5); L([[90, 70], [90, -230], [150, -230], [150, 70], [50, 70]], INK, 8, 0.4, 0.7); L([[-150, 70], [-150, 0], [-100, 0], [-100, 70]], INK, 6, 0.6, 0.8); L([[-50, -20], [10, -20], [10, -60], [-50, -60], [-50, -20]], BLUE, 6, 0.7, 0.9);
+    if (k >= 1) for (let i = 0; i < 3; i++) { const u = (gt * 0.35 + i / 3) % 1; ctx.globalAlpha = 1 - u; stroke(ctx, ring(120 + u * 60, -260 - u * 150, 22 + u * 26, 18 + u * 20, 0.1), '#888', 5, 1); ctx.globalAlpha = 1; } }
+  else if (name === 'tower') { [[-170, -210, 100, 280], [-40, -300, 110, 370], [100, -160, 100, 230]].forEach(([bx, by, bw, bh], i) => { L([[bx, 70], [bx, by], [bx + bw, by], [bx + bw, 70], [bx, 70]], INK, 8, i * 0.2, i * 0.2 + 0.35); if (k > i * 0.2 + 0.35) for (let r = 0; r < Math.floor(bh / 50) - 1; r++) for (let c = 0; c < 3; c++) { ctx.fillStyle = (r * 3 + c + Math.floor(gt * 0.7 + i)) % 5 ? 'rgba(42,111,219,0.35)' : '#f2c14e'; ctx.fillRect(bx + 14 + c * (bw - 28) / 3, by + 22 + r * 50, (bw - 28) / 3 - 8, 26); } }); L([[-230, 72], [240, 72]], GREEN, 9, 0.85, 1); }
+  ctx.restore();
+}
+SCENES.notes = (ctx, lt, shot, gt) => {
+  board(ctx, gt); const p = shot.p, n = p.lines.length, gap = Math.min(104, 720 / n);
+  write(ctx, p.title, 110, 150, 86, INK, lt, 0.25, { font: 'Permanent Marker' }); stroke(ctx, [[110, 176], [110 + textW(ctx, p.title, 86, 'Permanent Marker') * 0.5, 186], [110 + textW(ctx, p.title, 86, 'Permanent Marker'), 174]], RED, 8, seg(lt, 0.8, 1.3));
+  const dk = seg(lt, 0.4, 2.4); doodle(ctx, p.doodle, 430, p.big ? 900 : 760, p.big ? 1.1 : 1.6, dk, gt);
+  if (p.big) { const a = mk(shot, p.big.at) + 0.3, kk = backOut(seg(lt, a, a + 0.45)); if (kk > 0) { ctx.save(); ctx.translate(430, 380); ctx.scale(kk, kk); ctx.rotate(-0.04); ctx.font = '400 190px "Permanent Marker"'; ctx.textAlign = 'center'; ctx.fillStyle = RED; ctx.fillText(p.big.t, 0, 0); ctx.restore(); write(ctx, p.big.label, 430, 440, 46, INK, lt, a + 0.4, { align: 'center' }); } }
+  ctx.save(); ctx.translate(1390, 600); ctx.rotate(0.01); ctx.shadowColor = 'rgba(40,40,60,0.28)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 10; ctx.fillStyle = '#fffdf2'; ctx.fillRect(-470, -390, 940, 790); ctx.restore(); ctx.fillStyle = RED; ctx.beginPath(); ctx.arc(1390, 232, 14, 0, 7); ctx.fill();
+  p.lines.forEach((l, i) => { const a = mk(shot, l.at) + 0.3 + (l.d || 0), y = 340 + i * gap + (720 - n * gap) / 2; write(ctx, l.t, 990, y, 60, col(l.c), lt, a); if (lt > a && !l.c) { ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(962, y - 18, 7, 0, 7); ctx.fill(); } });
+};
+SCENES.title = (ctx, lt, shot, gt) => {
+  board(ctx, gt); const p = shot.p, w = textW(ctx, p.t, 150, 'Permanent Marker');
+  stroke(ctx, ring(W / 2, 330, 92, 86, 0.03), RED, 10, seg(lt, 0.1, 0.6)); write(ctx, p.n, W / 2, 375, 130, RED, lt, 0.3, { font: 'Permanent Marker', align: 'center' });
+  write(ctx, p.t, W / 2, 640, 150, INK, lt, 0.5, { font: 'Permanent Marker', align: 'center', dur: 0.6 }); stroke(ctx, [[W / 2 - w / 2, 690], [W / 2, 704], [W / 2 + w / 2, 688]], BLUE, 10, seg(lt, 1.0, 1.5));
+};
+SCENES.chart = (ctx, lt, shot, gt) => {
+  board(ctx, gt); const p = shot.p, X0 = 200, X1 = 1060, Y0 = 900, Y1 = 280, ys = p.pts.map(q => q[1]), ymax = 90000;
+  const X = v => lerp(X0, X1, (v - p.pts[0][0]) / (p.pts[p.pts.length - 1][0] - p.pts[0][0])), Y = v => lerp(Y0, Y1, v / ymax);
+  write(ctx, p.title, 110, 150, 70, INK, lt, 0.25, { font: 'Permanent Marker' });
+  stroke(ctx, [[X0, Y1 - 40], [X0, Y0], [X1 + 40, Y0]], INK, 7, seg(lt, 0.4, 1.2));
+  for (const v of [20000, 40000, 60000, 80000]) { write(ctx, '$' + v / 1000 + 'k', X0 - 120, Y(v) + 14, 40, '#666', lt, 0.9); ctx.strokeStyle = 'rgba(0,0,0,0.08)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(X0, Y(v)); ctx.lineTo(X1, Y(v)); ctx.stroke(); }
+  p.pts.forEach((q, i) => i % 2 === 0 && write(ctx, String(q[0]), X(q[0]) - 40, Y0 + 56, 40, '#666', lt, 1.0));
+  const a = mk(shot, p.at) + 1.2, prog = seg(lt, a, a + p.dur) * (p.pts.length - 1), line = [];
+  for (let i = 0; i <= Math.min(Math.floor(prog), p.pts.length - 1); i++) line.push([X(p.pts[i][0]), Y(ys[i])]);
+  const i0 = Math.floor(prog); if (i0 < p.pts.length - 1) line.push([lerp(X(p.pts[i0][0]), X(p.pts[i0 + 1][0]), prog % 1), lerp(Y(ys[i0]), Y(ys[i0 + 1]), prog % 1)]);
+  if (line.length > 1) { stroke(ctx, line, RED, 10, 1); const e = line[line.length - 1], cur = Math.round(lerp(ys[i0], ys[Math.min(i0 + 1, ys.length - 1)], i0 < p.pts.length - 1 ? prog % 1 : 0)); ctx.fillStyle = RED; ctx.beginPath(); ctx.arc(e[0], e[1], 14, 0, 7); ctx.fill(); write(ctx, '$' + cur.toLocaleString('en-US'), Math.min(e[0] - 60, X1 - 220), e[1] - 34, 56, RED, lt, a, { font: 'Permanent Marker', dur: 0.01 }); }
+  ctx.save(); ctx.translate(1500, 590); ctx.rotate(0.01); ctx.shadowColor = 'rgba(40,40,60,0.28)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 10; ctx.fillStyle = '#fffdf2'; ctx.fillRect(-340, -380, 680, 770); ctx.restore();
+  p.lines.forEach((l, i) => write(ctx, l.t, 1200, 310 + i * 100, 56, col(l.c), lt, mk(shot, l.at) + 0.3 + (l.d || 0)));
+};
+
 function renderFrame(t) {
   const ctx = document.getElementById('c').getContext('2d');
   const shot = TIMELINE.shots.find(s => t >= s.start && t < s.start + s.dur) || TIMELINE.shots[TIMELINE.shots.length - 1], lt = t - shot.start;

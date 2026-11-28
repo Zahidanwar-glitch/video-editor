@@ -1,0 +1,1117 @@
+{
+ "title": "Why Is Singapore So Rich?",
+ "voice": "af_heart",
+ "speed": 0.91,
+ "gap": 0.5,
+ "shots": [
+  {
+   "scene": "world",
+   "p": {},
+   "beats": [
+    "So this little dot right here is Singapore.",
+    "It's smaller than New York City, it's got no oil, hardly any farmland, and it even has to import a lot of its drinking water.",
+    "In nineteen sixty-five it got kicked out of Malaysia, and honestly, nobody expected much.",
+    "Today it's one of the richest countries on Earth. So what happened?"
+   ]
+  },
+  {
+   "scene": "notes",
+   "p": {
+    "title": "The short answer",
+    "doodle": "figure",
+    "lines": [
+     {
+      "t": "Short answer: location",
+      "at": 0
+     },
+     {
+      "t": "Longer answer: a few very",
+      "at": 1
+     },
+     {
+      "t": "unusual decisions",
+      "at": 1,
+      "d": 0.8
+     },
+     {
+      "t": "(one of them might annoy you)",
+      "at": 1,
+      "d": 3.2,
+      "c": "red"
+     }
+    ]
+   },
+   "beats": [
+    "The short answer is location. And we'll get to the map in a minute.",
+    "The longer answer is a handful of pretty unusual decisions. And at least one of them is probably going to annoy you. But let's start at the beginning, because the beginning was rough."
+   ]
+  },
+  {
+   "scene": "title",
+   "p": {
+    "n": "1",
+    "t": "A terrible start"
+   },
+   "beats": [
+    "Part one. A terrible start."
+   ]
+  },
+  {
+   "scene": "notes",
+   "p": {
+    "title": "August 1965",
+    "doodle": "figure_sad",
+    "lines": [
+     {
+      "t": "Pushed out of Malaysia",
+      "at": 0
+     },
+     {
+      "t": "About 2 million people",
+      "at": 1
+     },
+     {
+      "t": "Unemployment: roughly 10%",
+      "at": 1,
+      "d": 3.0
+     },
+     {
+      "t": "Slums and squatter huts",
+      "at": 1,
+      "d": 5.5
+     },
+     {
+      "t": "Britain closing its bases:",
+      "at": 3,
+      "c": "red"
+     },
+     {
+      "t": "about 1/5 of the economy",
+      "at": 3,
+      "d": 4.5,
+      "c": "red"
+     },
+     {
+      "t": "\"No signposts\"",
+      "at": 4,
+      "c": "blue"
+     }
+    ],
+    "big": {
+     "t": "$500",
+     "label": "income per person, per year",
+     "at": 2
+    }
+   },
+   "beats": [
+    "So, nineteen sixty-five. Singapore's just been pushed out of Malaysia, and the prime minister, Lee Kuan Yew, actually tears up on live television while he's announcing it.",
+    "And you can sort of see why. It's about two million people on an island with no resources. Unemployment's somewhere around ten percent, and a lot of families are living in overcrowded shophouses and squatter huts.",
+    "The average income is around five hundred dollars a year.",
+    "And then it gets worse. A couple of years later, Britain announces it's closing its military bases. Those bases were about a fifth of the whole economy, and tens of thousands of jobs.",
+    "Lee later wrote that it felt like setting off on a journey with no signposts. Which is a polite way of saying, nobody had a plan that was guaranteed to work."
+   ]
+  },
+  {
+   "scene": "title",
+   "p": {
+    "n": "2",
+    "t": "The one thing it had"
+   },
+   "beats": [
+    "Part two. The one thing it had."
+   ]
+  },
+  {
+   "scene": "map",
+   "p": {
+    "box": [
+     [
+      28,
+      -14
+     ],
+     [
+      138,
+      44
+     ]
+    ],
+    "zoom": [
+     1,
+     1.08
+    ],
+    "items": [
+     {
+      "k": "label",
+      "t": "EUROPE",
+      "ll": [
+       36,
+       41
+      ],
+      "at": 0,
+      "size": 54
+     },
+     {
+      "k": "label",
+      "t": "MIDDLE EAST",
+      "ll": [
+       44,
+       25
+      ],
+      "at": 0,
+      "d": 0.4,
+      "size": 46
+     },
+     {
+      "k": "label",
+      "t": "CHINA",
+      "ll": [
+       104,
+       34
+      ],
+      "at": 0,
+      "d": 0.8,
+      "size": 54
+     },
+     {
+      "k": "label",
+      "t": "INDIA",
+      "ll": [
+       75,
+       22
+      ],
+      "at": 0,
+      "d": 1.2,
+      "size": 46
+     },
+     {
+      "k": "route",
+      "pts": [
+       [
+        32.5,
+        31
+       ],
+       [
+        33.5,
+        27
+       ],
+       [
+        38,
+        20
+       ],
+       [
+        43,
+        12.5
+       ],
+       [
+        51,
+        12.5
+       ],
+       [
+        62,
+        10
+       ],
+       [
+        78,
+        5.5
+       ],
+       [
+        92,
+        6.2
+       ],
+       [
+        97.5,
+        5.2
+       ],
+       [
+        100.6,
+        2.8
+       ],
+       [
+        103.5,
+        1.2
+       ],
+       [
+        106,
+        4
+       ],
+       [
+        111,
+        12
+       ],
+       [
+        117,
+        21
+       ],
+       [
+        122,
+        30
+       ]
+      ],
+      "at": 1,
+      "ships": 14,
+      "speed": 0.045
+     },
+     {
+      "k": "circle",
+      "ll": [
+       103.82,
+       1.33
+      ],
+      "at": 1,
+      "d": 3.0,
+      "r": 46
+     },
+     {
+      "k": "label",
+      "t": "Singapore",
+      "ll": [
+       106.5,
+       -4.5
+      ],
+      "at": 1,
+      "d": 3.4,
+      "c": "red",
+      "font": "m",
+      "size": 64,
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "A really good address",
+      "ll": [
+       50,
+       -6
+      ],
+      "at": 0,
+      "d": 1.6,
+      "font": "m",
+      "size": 66,
+      "c": "blue",
+      "tag": true
+     }
+    ]
+   },
+   "beats": [
+    "What Singapore did have was an address. And it's a really, really good one.",
+    "If you're shipping anything between Europe or the Middle East and East Asia, the short way round is through here."
+   ]
+  },
+  {
+   "scene": "map",
+   "p": {
+    "box": [
+     [
+      91,
+      -8
+     ],
+     [
+      114,
+      13
+     ]
+    ],
+    "zoom": [
+     1,
+     1.13
+    ],
+    "items": [
+     {
+      "k": "label",
+      "t": "MALAYSIA",
+      "ll": [
+       101.3,
+       4.6
+      ],
+      "at": 0,
+      "size": 50
+     },
+     {
+      "k": "label",
+      "t": "INDONESIA",
+      "ll": [
+       99.4,
+       0.2
+      ],
+      "at": 0,
+      "d": 0.3,
+      "size": 50
+     },
+     {
+      "k": "route",
+      "pts": [
+       [
+        84,
+        5.6
+       ],
+       [
+        92,
+        6.2
+       ],
+       [
+        96.2,
+        6.0
+       ],
+       [
+        98.6,
+        4.6
+       ],
+       [
+        100.4,
+        3.0
+       ],
+       [
+        101.9,
+        2.1
+       ],
+       [
+        103.1,
+        1.35
+       ],
+       [
+        104.2,
+        1.2
+       ],
+       [
+        105.4,
+        2.4
+       ],
+       [
+        108,
+        5.5
+       ],
+       [
+        113,
+        9.5
+       ]
+      ],
+      "at": 0,
+      "d": 3.0,
+      "ships": 16,
+      "speed": 0.05,
+      "hl": [
+       0.2,
+       0.62
+      ]
+     },
+     {
+      "k": "label",
+      "t": "Strait of Malacca",
+      "ll": [
+       92.3,
+       9.0
+      ],
+      "at": 0,
+      "d": 0.6,
+      "font": "m",
+      "size": 62,
+      "c": "blue",
+      "tag": true
+     },
+     {
+      "k": "arrow",
+      "from": [
+       97.5,
+       8.2
+      ],
+      "to": [
+       99.3,
+       4.1
+      ],
+      "at": 0,
+      "d": 1.2,
+      "c": "blue"
+     },
+     {
+      "k": "label",
+      "t": "about 1/4 of world sea trade",
+      "ll": [
+       104.5,
+       10.6
+      ],
+      "at": 0,
+      "d": 6.0,
+      "size": 58,
+      "tag": true
+     },
+     {
+      "k": "circle",
+      "ll": [
+       103.82,
+       1.33
+      ],
+      "at": 1,
+      "r": 60
+     },
+     {
+      "k": "label",
+      "t": "Singapore: right at the exit",
+      "ll": [
+       104.6,
+       -2.4
+      ],
+      "at": 1,
+      "d": 0.5,
+      "c": "red",
+      "font": "m",
+      "size": 54,
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "fuel  +  repairs  +  cargo swaps",
+      "ll": [
+       104.6,
+       -4.3
+      ],
+      "at": 1,
+      "d": 3.2,
+      "size": 50,
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "British trading post: 1819",
+      "ll": [
+       92.3,
+       -5.2
+      ],
+      "at": 2,
+      "d": 2.0,
+      "size": 52,
+      "tag": true
+     }
+    ]
+   },
+   "beats": [
+    "This is the Strait of Malacca. At its narrowest it's only a few kilometres wide, and roughly a quarter of everything the world ships by sea squeezes through it.",
+    "And Singapore is sitting right at the exit. Every one of those ships needs fuel, repairs, and somewhere to swap cargo.",
+    "The British had figured that out back in eighteen nineteen, which is why they set up a trading post here in the first place. So the port wasn't new. But a port on its own doesn't make you rich. Plenty of places have ports."
+   ]
+  },
+  {
+   "scene": "title",
+   "p": {
+    "n": "3",
+    "t": "The bet"
+   },
+   "beats": [
+    "Part three. The bet."
+   ]
+  },
+  {
+   "scene": "notes",
+   "p": {
+    "title": "Everyone else vs Singapore",
+    "doodle": "factory",
+    "lines": [
+     {
+      "t": "1960s: most new countries",
+      "at": 0
+     },
+     {
+      "t": "kept foreign companies OUT",
+      "at": 0,
+      "d": 4.5,
+      "c": "red"
+     },
+     {
+      "t": "Singapore: come on in",
+      "at": 1,
+      "c": "green"
+     },
+     {
+      "t": "Low taxes",
+      "at": 1,
+      "d": 3.2
+     },
+     {
+      "t": "Reliable workforce",
+      "at": 1,
+      "d": 5.0
+     },
+     {
+      "t": "Factory site ready on arrival",
+      "at": 1,
+      "d": 7.0
+     },
+     {
+      "t": "...and went knocking on doors",
+      "at": 2,
+      "c": "blue"
+     }
+    ]
+   },
+   "beats": [
+    "So here's the decision that I think mattered most. In the sixties, a lot of newly independent countries were suspicious of big foreign companies. Which is fair enough, honestly, given the history. Many of them kept those companies out, and tried to build their own industries behind tariff walls.",
+    "Singapore went the other way. It basically put up a sign that said, come on in. Low taxes, no fuss about who owns what, a workforce that shows up, and a government that'll have your factory site ready before you land.",
+    "And it didn't just wait for them to call. Its Economic Development Board opened offices overseas, in places like New York and Hong Kong, and sent people to knock on company doors, pitching a country that most executives couldn't have found on a map."
+   ]
+  },
+  {
+   "scene": "map",
+   "p": {
+    "box": [
+     [
+      103.52,
+      1.1
+     ],
+     [
+      104.16,
+      1.52
+     ]
+    ],
+    "zoom": [
+     1,
+     1.035
+    ],
+    "items": [
+     {
+      "k": "label",
+      "t": "MALAYSIA",
+      "ll": [
+       103.555,
+       1.455
+      ],
+      "at": 0,
+      "size": 48
+     },
+     {
+      "k": "label",
+      "t": "SINGAPORE",
+      "ll": [
+       103.76,
+       1.375
+      ],
+      "at": 0,
+      "size": 54,
+      "font": "m"
+     },
+     {
+      "k": "pin",
+      "ll": [
+       103.7,
+       1.315
+      ],
+      "t": "Jurong: a drained swamp",
+      "at": 0,
+      "d": 1.6,
+      "c": "red",
+      "dx": -430,
+      "dy": 150
+     },
+     {
+      "k": "label",
+      "t": "\"Goh's Folly\"",
+      "ll": [
+       103.59,
+       1.235
+      ],
+      "at": 0,
+      "d": 5.0,
+      "size": 56,
+      "c": "blue",
+      "font": "m",
+      "tag": true
+     },
+     {
+      "k": "pin",
+      "ll": [
+       103.84,
+       1.265
+      ],
+      "t": "The port",
+      "at": 1,
+      "c": "blue",
+      "dx": 40,
+      "dy": 120
+     },
+     {
+      "k": "label",
+      "t": "Early 1970s: not enough workers",
+      "ll": [
+       103.86,
+       1.2
+      ],
+      "at": 1,
+      "d": 4.5,
+      "size": 50,
+      "c": "green",
+      "tag": true
+     }
+    ]
+   },
+   "beats": [
+    "They even drained a swamp for it. That's Jurong, on the west of the island. Critics called it Goh's Folly, after the finance minister behind it, because for the first few years it sat mostly empty.",
+    "And then it didn't. Companies like Texas Instruments and Hewlett-Packard turned up, and by the early seventies Singapore had gone from not having enough jobs, to not having enough workers."
+   ]
+  },
+  {
+   "scene": "title",
+   "p": {
+    "n": "4",
+    "t": "The boring stuff"
+   },
+   "beats": [
+    "Part four. Getting the boring stuff right."
+   ]
+  },
+  {
+   "scene": "notes",
+   "p": {
+    "title": "Making the place work",
+    "doodle": "tower",
+    "lines": [
+     {
+      "t": "Housing: built fast, then sold",
+      "at": 1
+     },
+     {
+      "t": "~80% live in public flats",
+      "at": 1,
+      "d": 4.0,
+      "c": "green"
+     },
+     {
+      "t": "Corruption: prosecuted,",
+      "at": 2
+     },
+     {
+      "t": "even ministers",
+      "at": 2,
+      "d": 3.2,
+      "c": "red"
+     },
+     {
+      "t": "English as the working language",
+      "at": 3
+     },
+     {
+      "t": "Forced savings: 1/3+ of pay",
+      "at": 4
+     }
+    ]
+   },
+   "beats": [
+    "Now, the part that doesn't make headlines. Foreign companies only stay if the place actually works. So the government went after the basics, pretty relentlessly.",
+    "Housing first. It built public flats at a ridiculous pace, and then sold them to the people living in them. Today close to eighty percent of Singaporeans live in public housing, and most of them own it.",
+    "Corruption next. Officials got paid well, and the ones who took bribes got prosecuted, including ministers. Singapore regularly ranks among the least corrupt countries in the world.",
+    "And language. English became the working language, which was partly about keeping the peace between the Chinese, Malay and Indian communities, and partly because it's the language the investors spoke.",
+    "And savings. Workers and their employers put a big slice of every pay cheque, these days over a third of it, into a compulsory savings fund. That's a lot of what people use to buy those flats, and to retire on."
+   ]
+  },
+  {
+   "scene": "map",
+   "p": {
+    "box": [
+     [
+      103.52,
+      1.1
+     ],
+     [
+      104.16,
+      1.52
+     ]
+    ],
+    "zoom": [
+     1,
+     1.035
+    ],
+    "items": [
+     {
+      "k": "label",
+      "t": "MALAYSIA (Johor)",
+      "ll": [
+       103.555,
+       1.455
+      ],
+      "at": 0,
+      "size": 48
+     },
+     {
+      "k": "label",
+      "t": "SINGAPORE",
+      "ll": [
+       103.76,
+       1.36
+      ],
+      "at": 0,
+      "size": 54,
+      "font": "m"
+     },
+     {
+      "k": "route",
+      "pts": [
+       [
+        103.75,
+        1.52
+       ],
+       [
+        103.765,
+        1.47
+       ],
+       [
+        103.77,
+        1.445
+       ],
+       [
+        103.79,
+        1.4
+       ]
+      ],
+      "at": 0,
+      "d": 3.0,
+      "c": "blue",
+      "w": 12
+     },
+     {
+      "k": "label",
+      "t": "water pipes from Malaysia",
+      "ll": [
+       103.8,
+       1.46
+      ],
+      "at": 0,
+      "d": 3.4,
+      "size": 50,
+      "c": "blue",
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "deal ends in 2061",
+      "ll": [
+       103.8,
+       1.425
+      ],
+      "at": 0,
+      "d": 6.0,
+      "size": 50,
+      "c": "red",
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "Reservoirs",
+      "ll": [
+       103.59,
+       1.27
+      ],
+      "at": 1,
+      "d": 2.5,
+      "size": 52,
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "Desalination",
+      "ll": [
+       103.59,
+       1.235
+      ],
+      "at": 1,
+      "d": 4.0,
+      "size": 52,
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "NEWater: recycled wastewater",
+      "ll": [
+       103.59,
+       1.2
+      ],
+      "at": 1,
+      "d": 5.6,
+      "size": 52,
+      "c": "green",
+      "tag": true
+     }
+    ]
+   },
+   "beats": [
+    "Then there's water. Remember, Singapore doesn't have enough of its own. For decades, a big share has come through pipes from Malaysia, under a deal that runs out in twenty sixty-one.",
+    "Which is a slightly nervous position to be in. So it's spent years building reservoirs, desalination plants, and a system that recycles wastewater back into drinking water. They call it NEWater. It's cleaner than it sounds."
+   ]
+  },
+  {
+   "scene": "title",
+   "p": {
+    "n": "5",
+    "t": "Moving up"
+   },
+   "beats": [
+    "Part five. Moving up."
+   ]
+  },
+  {
+   "scene": "chart",
+   "p": {
+    "title": "Income per person (US$, World Bank)",
+    "pts": [
+     [
+      1965,
+      516
+     ],
+     [
+      1975,
+      2490
+     ],
+     [
+      1985,
+      7002
+     ],
+     [
+      1995,
+      24915
+     ],
+     [
+      2005,
+      29961
+     ],
+     [
+      2015,
+      55647
+     ],
+     [
+      2023,
+      84734
+     ]
+    ],
+    "at": 0,
+    "dur": 34,
+    "lines": [
+     {
+      "t": "Electronics",
+      "at": 1
+     },
+     {
+      "t": "> Oil refining",
+      "at": 1,
+      "d": 1.8
+     },
+     {
+      "t": "> Chemicals",
+      "at": 1,
+      "d": 2.8
+     },
+     {
+      "t": "> Banking",
+      "at": 1,
+      "d": 3.6
+     },
+     {
+      "t": "> Computer chips",
+      "at": 1,
+      "d": 4.6
+     },
+     {
+      "t": "40M+ containers a year",
+      "at": 2,
+      "d": 2.0,
+      "c": "blue"
+     },
+     {
+      "t": "2023: about $85,000",
+      "at": 3,
+      "d": 2.0,
+      "c": "green"
+     }
+    ]
+   },
+   "beats": [
+    "Here's the thing about cheap factory work, though. It only works while you're cheap. So as wages rose, Singapore kept deliberately shifting to stuff that paid better.",
+    "It went from assembling electronics, to refining oil, to chemicals, to banking, to making computer chips. My favourite detail is the oil. Singapore has none, and it's still one of the biggest oil refining and trading hubs on the planet.",
+    "The port kept growing too. In twenty twenty-four it handled over forty million containers, which makes it the second busiest container port in the world.",
+    "And that five hundred dollars? By twenty twenty-three, income per person was around eighty-five thousand. That's a bit higher than the United States."
+   ]
+  },
+  {
+   "scene": "map",
+   "p": {
+    "box": [
+     [
+      103.52,
+      1.1
+     ],
+     [
+      104.16,
+      1.52
+     ]
+    ],
+    "zoom": [
+     1,
+     1.035
+    ],
+    "items": [
+     {
+      "k": "label",
+      "t": "SINGAPORE",
+      "ll": [
+       103.76,
+       1.375
+      ],
+      "at": 0,
+      "size": 54,
+      "font": "m"
+     },
+     {
+      "k": "label",
+      "t": "Land area: about +25% since the 1960s",
+      "ll": [
+       103.59,
+       1.2
+      ],
+      "at": 0,
+      "d": 3.5,
+      "size": 54,
+      "c": "green",
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "imported sand, filled-in sea",
+      "ll": [
+       103.59,
+       1.165
+      ],
+      "at": 0,
+      "d": 6.5,
+      "size": 48,
+      "tag": true
+     },
+     {
+      "k": "pin",
+      "ll": [
+       103.99,
+       1.36
+      ],
+      "t": "Changi Airport, 1981",
+      "at": 1,
+      "c": "red",
+      "dx": -200,
+      "dy": -170
+     },
+     {
+      "k": "label",
+      "t": "used to be water",
+      "ll": [
+       103.93,
+       1.46
+      ],
+      "at": 1,
+      "d": 3.0,
+      "size": 50,
+      "c": "blue",
+      "tag": true
+     }
+    ]
+   },
+   "beats": [
+    "One more thing that I find kind of wild. Singapore has literally made itself bigger. Since the sixties it's added roughly a quarter to its land area, mostly by importing sand and filling in the sea.",
+    "Changi Airport, which opened in nineteen eighty-one, sits largely on land that used to be water."
+   ]
+  },
+  {
+   "scene": "title",
+   "p": {
+    "n": "6",
+    "t": "The catch"
+   },
+   "beats": [
+    "Part six. The catch."
+   ]
+  },
+  {
+   "scene": "notes",
+   "p": {
+    "title": "The part that might annoy you",
+    "doodle": "figure_sad",
+    "lines": [
+     {
+      "t": "Same party in power since 1959",
+      "at": 1
+     },
+     {
+      "t": "Tight limits on protest and press",
+      "at": 1,
+      "d": 4.0
+     },
+     {
+      "t": "Chewing gum sales: banned",
+      "at": 1,
+      "d": 9.0,
+      "c": "red"
+     },
+     {
+      "t": "Very expensive city",
+      "at": 2
+     },
+     {
+      "t": "1 million+ foreign workers",
+      "at": 2,
+      "d": 3.0
+     },
+     {
+      "t": "Birth rate: under 1 per woman",
+      "at": 3
+     },
+     {
+      "t": "Price of success? People disagree.",
+      "at": 4,
+      "c": "blue"
+     }
+    ]
+   },
+   "beats": [
+    "Okay, so I said one part of this would probably annoy you. Here it is.",
+    "Singapore got rich with a government that controls a lot. The same party has been in power since nineteen fifty-nine. There are tight limits on protest and on the press. You can be fined for things most countries wouldn't notice, and yes, selling chewing gum really is banned.",
+    "It's also one of the most expensive cities in the world, and it leans heavily on foreign workers, more than a million of them, many on low pay with few of the benefits citizens get.",
+    "And there's a slower problem. Singapore now has one of the lowest birth rates in the world, under one child per woman. For a country whose main resource has always been its people, that's a real worry.",
+    "People argue about whether the control was the price of the success, or whether Singapore would have done fine without it. I honestly don't know. But I don't think you can tell the story properly and leave it out."
+   ]
+  },
+  {
+   "scene": "notes",
+   "p": {
+    "title": "So why is Singapore rich?",
+    "doodle": "figure_happy",
+    "lines": [
+     {
+      "t": "Location got it into the game",
+      "at": 0
+     },
+     {
+      "t": "Decisions did the rest",
+      "at": 0,
+      "d": 5.0,
+      "c": "green"
+     },
+     {
+      "t": "Open door + working basics + upgrading",
+      "at": 1
+     },
+     {
+      "t": "Can anyone copy it?",
+      "at": 2
+     },
+     {
+      "t": "Next: Dubai",
+      "at": 2,
+      "d": 3.0,
+      "c": "red"
+     },
+     {
+      "t": "Subscribe for the next one",
+      "at": 3,
+      "c": "blue"
+     }
+    ]
+   },
+   "beats": [
+    "So, why is Singapore so rich? A great location got it into the game. But lots of places have a great location. What made the difference was a string of decisions about what to do with it.",
+    "If I had to boil it down, it's roughly this. Let the world's companies in, make the place actually run properly, and keep moving up before you get stuck.",
+    "Could another country just copy it? Some have tried. Dubai is probably the closest, and that's a story with a lot more oil in it, and a lot more sand.",
+    "That's the next video. If you got something out of this one, subscribe, and I'll see you there."
+   ]
+  }
+ ],
+ "ticks": true
+}

@@ -1,0 +1,43 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"Patrick Hand";src:url(../fonts/patrick-hand-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:"Permanent Marker";src:url(../fonts/permanent-marker-latin-400-normal.woff2) format('woff2')}
+html,body{margin:0;background:#fbfaf6}canvas{display:block}</style></head><body><canvas id="c"></canvas>
+<script src="../engine/vendor/d3-array.min.js"></script><script src="../engine/vendor/d3-geo.min.js"></script><script src="../engine/vendor/topojson-client.min.js"></script>
+<script>
+const INK='#1c1c1e',RED='#d8342b',BLUE='#2a6fdb',GOLD='#f2b53a';
+const ring=(cx,cy,rx,ry,w=0.02)=>Array.from({length:73},(_,i)=>{const a=-1.9+i/72*Math.PI*2.1,r=1+Math.sin(i*0.4)*w;return[cx+Math.cos(a)*rx*r,cy+Math.sin(a)*ry*r];});
+function line(g,pts,c,w){g.strokeStyle=c;g.lineWidth=w;g.lineCap='round';g.lineJoin='round';g.beginPath();pts.forEach((p,i)=>i?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]));g.stroke();}
+function logo(g,cx,cy,R){ // compass with a coin at its centre
+  line(g,ring(cx,cy,R,R),INK,R*0.075);
+  for(let i=0;i<16;i++){const a=i*Math.PI/8,r0=R*(i%4?0.86:0.8);line(g,[[cx+Math.cos(a)*r0,cy+Math.sin(a)*r0],[cx+Math.cos(a)*R*0.93,cy+Math.sin(a)*R*0.93]],INK,R*0.03);}
+  const star=(len,wid,col,rot)=>{g.save();g.translate(cx,cy);g.rotate(rot);g.fillStyle=col;g.beginPath();g.moveTo(0,-len);g.lineTo(wid,0);g.lineTo(-wid,0);g.closePath();g.fill();g.restore();};
+  star(R*0.74,R*0.17,RED,0);star(R*0.74,R*0.17,INK,Math.PI);star(R*0.6,R*0.15,INK,Math.PI/2);star(R*0.6,R*0.15,INK,-Math.PI/2);
+  g.fillStyle='#c98a16';g.beginPath();g.arc(cx,cy+R*0.02,R*0.3,0,7);g.fill();g.fillStyle=GOLD;g.beginPath();g.arc(cx,cy,R*0.3,0,7);g.fill();line(g,ring(cx,cy,R*0.3,R*0.3,0.01),INK,R*0.04);
+  g.fillStyle=INK;g.font=`400 ${R*0.4}px "Permanent Marker"`;g.textAlign='center';g.textBaseline='middle';g.fillText('$',cx,cy+R*0.03);
+}
+function board(g,W,H){g.fillStyle='#fbfaf6';g.fillRect(0,0,W,H);const gr=g.createRadialGradient(W/2,H/2,H*0.3,W/2,H/2,Math.max(W,H)*0.75);gr.addColorStop(0,'rgba(0,0,0,0)');gr.addColorStop(1,'rgba(60,70,90,0.14)');g.fillStyle=gr;g.fillRect(0,0,W,H);}
+function ship(g,x,y,rot,s,c){g.save();g.translate(x,y);g.rotate(rot);g.scale(s,s);g.fillStyle=INK;g.beginPath();g.moveTo(-17,-6);g.lineTo(13,-6);g.lineTo(20,0);g.lineTo(13,6);g.lineTo(-17,6);g.closePath();g.fill();g.fillStyle=c;g.fillRect(-12,-4,18,8);g.restore();}
+window.draw=async(asset)=>{
+  await Promise.all([...document.fonts].map(f=>f.load()));
+  const c=document.getElementById('c'),g=c.getContext('2d');
+  if(asset==='logo'){c.width=c.height=800;board(g,800,800);logo(g,400,400,300);}
+  if(asset==='watermark'){c.width=c.height=450;g.clearRect(0,0,450,450);g.fillStyle='#fbfaf6';g.beginPath();g.arc(225,225,222,0,7);g.fill();logo(g,225,225,186);}
+  if(asset==='banner'){const W=2560,H=1440;c.width=W;c.height=H;board(g,W,H);
+    const w=await (await fetch('../engine/vendor/countries-110m.json')).json(),f=topojson.feature(w,w.objects.countries);f.features=f.features.filter(x=>x.properties.name!=='Antarctica');
+    const proj=d3.geoNaturalEarth1().fitExtent([[80,60],[W-80,H-60]],f);g.strokeStyle='rgba(28,28,30,0.30)';g.lineWidth=3;g.lineJoin='round';g.stroke(new Path2D(d3.geoPath(proj)(f)));
+    const route=[[-74,40],[-40,38],[-9,36],[12,35],[32,31],[43,12.5],[78,5.5],[100.6,2.8],[103.8,1.3],[117,21],[140,35]].map(p=>proj(p));g.save();g.setLineDash([18,20]);g.globalAlpha=0.45;line(g,route,RED,6);g.restore();
+    route.forEach((p,i)=>{if(i&&i<route.length-1)ship(g,p[0],p[1],Math.atan2(route[i+1][1]-p[1],route[i+1][0]-p[0]),2.2,[RED,BLUE,'#2f9e58',GOLD][i%4]);});
+    g.fillStyle='rgba(251,250,246,0.9)';g.fillRect(507,508,1546,423);
+    logo(g,720,720,150);g.textAlign='left';g.textBaseline='alphabetic';g.fillStyle=INK;g.font='400 128px "Permanent Marker"';g.fillText('COIN & COMPASS',920,716);
+    line(g,[[920,748],[1500,762],[2010,744]],RED,10);g.font='400 76px "Patrick Hand"';g.fillStyle=INK;g.fillText('How money shapes the map',924,840);g.fillStyle=BLUE;g.font='400 50px "Patrick Hand"';g.fillText('A new explainer every week',924,905);}
+  if(asset==='thumb'){const W=1920,H=1080;c.width=W;c.height=H;board(g,W,H);
+    const w=await (await fetch('../engine/vendor/countries-10m.json')).json(),f=topojson.feature(w,w.objects.countries);const box=[[96.5,-4.5],[109.5,8.5]];
+    f.features=f.features.filter(x=>{const [[a,b],[c2,d]]=d3.geoBounds(x);return c2>box[0][0]&&a<box[1][0]&&d>box[0][1]&&b<box[1][1]&&c2-a<300;});
+    const proj=d3.geoMercator().fitExtent([[-80,-40],[1000,H+40]],{type:'MultiPoint',coordinates:box}),land=new Path2D(d3.geoPath(proj)(f));g.fillStyle='#e9e4d2';g.fill(land);g.strokeStyle=INK;g.lineWidth=6;g.lineJoin='round';g.stroke(land);
+    const s=proj([103.82,1.33]);g.fillStyle=RED;g.beginPath();g.arc(s[0],s[1],24,0,7);g.fill();line(g,ring(s[0],s[1],110,96,0.03),RED,18);
+    line(g,[[s[0]+330,s[1]+250],[s[0]+250,s[1]+140],[s[0]+130,s[1]+70]],RED,18);line(g,[[s[0]+200,s[1]+62],[s[0]+124,s[1]+66],[s[0]+150,s[1]+140]],RED,18);
+    const fd=g.createLinearGradient(820,0,1040,0);fd.addColorStop(0,'rgba(251,250,246,0)');fd.addColorStop(1,'rgba(251,250,246,0.96)');g.fillStyle=fd;g.fillRect(820,0,1100,H);
+    const T=(t,x,y,size,col,hl)=>{g.font=`400 ${size}px "Permanent Marker"`;g.textAlign='left';g.textBaseline='alphabetic';const wd=g.measureText(t).width;if(hl){g.save();g.translate(x-24,y-size*0.86);g.rotate(-0.012);g.fillStyle=hl;g.fillRect(0,0,wd+48,size*1.12);g.restore();}g.fillStyle=col;g.fillText(t,x,y);};
+    T('NO OIL.',1010,250,170,INK);T('NO LAND.',1010,450,170,INK);T('RICHER',1010,700,190,'#fff',RED);T('THAN THE US',1010,900,128,INK,'#ffd84a');}
+};
+</script></body></html>
