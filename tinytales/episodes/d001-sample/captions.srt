@@ -1,0 +1,15 @@
+1
+00:00:00,600 --> 00:00:05,434
+In nineteen twenty-three, a loaf of bread in Berlin cost two hundred billion marks.
+
+2
+00:00:06,184 --> 00:00:11,789
+In two thousand eight, Zimbabwe printed a single banknote worth one hundred trillion dollars.
+
+3
+00:00:12,539 --> 00:00:18,505
+Both governments had tried the same simple idea. If a country needs money, why not just print more?
+
+4
+00:00:19,255 --> 00:00:22,264
+The answer starts with the one thing that money cannot do.

@@ -12,7 +12,7 @@ const path = require('path');
   await page.goto('file://' + path.resolve(dir, process.env.TT_PAGE || 'index.html'));
   const size = await page.evaluate(() => { const c = document.getElementById('c'); return { width: c.width, height: c.height }; });
   await page.setViewportSize(size);
-  await page.evaluate(() => Promise.all([500, 600, 700].map(w => document.fonts.load(w + ' 40px Fredoka'))));
+  await page.evaluate(async () => { await Promise.all([...document.fonts].map(f => f.load().catch(() => 0))); if (window.READY) await window.READY; });
   const { DURATION, FPS } = await page.evaluate(() => ({ DURATION, FPS }));
   if (flag === '--frames') {
     for (const t of a.split(',').map(Number)) {
