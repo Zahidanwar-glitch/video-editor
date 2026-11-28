@@ -109,6 +109,7 @@ SCENES.map = (ctx, lt, shot, gt) => {
       ctx.save(); ctx.setLineDash([14, 16]); ctx.globalAlpha = 0.55; stroke(ctx, pts, INK, 4, seg(lt, at, at + 2)); ctx.restore();
       for (let i = 0; i < it.ships; i++) { const raw = (lt - at) * (it.speed || 0.05) + i / it.ships, u = raw % 1; if (raw < 1 && u < i / it.ships) continue; const f = u * (pts.length - 2), a = pts[Math.floor(f)], b = pts[Math.floor(f) + 1];
         ctx.save(); ctx.translate(lerp(a[0], b[0], f % 1), lerp(a[1], b[1], f % 1)); ctx.rotate(Math.atan2(b[1] - a[1], b[0] - a[0])); ctx.scale(1.6, 1.6); ctx.fillStyle = INK; ctx.beginPath(); ctx.moveTo(-17, -6); ctx.lineTo(13, -6); ctx.lineTo(20, 0); ctx.lineTo(13, 6); ctx.lineTo(-17, 6); ctx.closePath(); ctx.fill(); ctx.fillStyle = [RED, BLUE, GREEN, '#e0a030'][i % 4]; ctx.fillRect(-12, -4, 18, 8); ctx.restore(); } }
+    else if (it.k === 'range') { const gp = new Path2D(d3.geoPath(M.proj)(d3.geoCircle().center(it.ll).radius(it.deg)())); ctx.save(); ctx.globalAlpha = 0.16 * seg(lt, at, at + 0.8); ctx.fillStyle = c; ctx.fill(gp); ctx.globalAlpha = seg(lt, at, at + 0.8); ctx.setLineDash([18, 14]); ctx.strokeStyle = c; ctx.lineWidth = 6; ctx.stroke(gp); ctx.restore(); }
     else later.push([it, at, c]); });
   later.forEach(([it, at, c]) => { const font = it.font === 'm' ? 'Permanent Marker' : 'Patrick Hand', size = it.size || 52;
     if (it.k === 'label') { const q = P(it.ll); if (it.tag) tagBox(ctx, q[0] - 22, q[1] - size * 0.95, textW(ctx, it.t, size, font) + 44, size * 1.4, (lt - at + 0.15) / 0.25); write(ctx, it.t, q[0], q[1], size, c, lt, at, { font }); }
@@ -158,10 +159,28 @@ SCENES.chart = (ctx, lt, shot, gt) => {
   p.lines.forEach((l, i) => write(ctx, l.t, 1200, 310 + i * 100, 56, col(l.c), lt, mk(shot, l.at) + 0.3 + (l.d || 0)));
 };
 
+SCENES.vbig = (ctx, lt, shot, gt) => {
+  board(ctx, gt); const p = shot.p; let y = p.y || H * 0.22;
+  p.lines.forEach(l => { const at = mk(shot, l.at) + 0.3 + (l.d || 0), size = l.size || 110, font = l.font === 'h' ? 'Patrick Hand' : 'Permanent Marker', kk = backOut(seg(lt, at, at + 0.4));
+    y += size * 1.0;
+    if (kk > 0) { ctx.save(); ctx.translate(W / 2, y); ctx.scale(kk, kk); ctx.rotate(l.rot || 0); const w = textW(ctx, l.t, size, font); if (l.hl) { ctx.fillStyle = col(l.hl) === l.hl ? l.hl : col(l.hl); ctx.fillRect(-w / 2 - 26, -size * 0.82, w + 52, size * 1.12); }
+      ctx.font = `400 ${size}px "${font}"`; ctx.textAlign = 'center'; ctx.fillStyle = l.hl ? '#fff' : col(l.c); ctx.fillText(l.t, 0, 0); ctx.restore(); }
+    y += size * 0.38; });
+  if (p.doodle) doodle(ctx, p.doodle, W / 2, H * 0.74, 1.5, seg(lt, 0.3, 2), gt);
+};
+function overlays(ctx, t) {
+  if (TIMELINE.hook) { const size = W < H ? 62 : 54, lines = TIMELINE.hook.split('|'), wmax = Math.max(...lines.map(l => textW(ctx, l, size, 'Permanent Marker')));
+    tagBox(ctx, W / 2 - wmax / 2 - 30, 150, wmax + 60, lines.length * size * 1.25 + 36, 1); lines.forEach((l, i) => write(ctx, l, W / 2, 150 + size * 1.05 + i * size * 1.25, size, INK, 9, 0, { font: 'Permanent Marker', align: 'center' })); }
+  const c = (TIMELINE.caps || []).find(q => t >= q.a - 0.05 && t < q.b + 0.15); if (!c) return;
+  const words = c.t.split(' '), chunks = []; for (let i = 0; i < words.length; i += 4) chunks.push(words.slice(i, i + 4).join(' ')); if (chunks.length > 1 && chunks[chunks.length - 1].split(' ').length === 1) { const last = chunks.pop(); chunks[chunks.length - 1] += ' ' + last; }
+  const total = c.t.length; let acc = 0, cur = chunks[0]; const u = clamp((t - c.a) / (c.b - c.a)); for (const ch of chunks) { acc += ch.length + 1; cur = ch; if (u < acc / total) break; }
+  let size = 76; while (textW(ctx, cur, size, 'Permanent Marker') > W - 150) size -= 4; const w = textW(ctx, cur, size, 'Permanent Marker'), y = H * 0.76; ctx.save(); ctx.fillStyle = 'rgba(28,28,30,0.92)'; rrect(ctx, W / 2 - w / 2 - 34, y - size * 0.92, w + 68, size * 1.35, 22); ctx.fill();
+  ctx.font = `400 ${size}px "Permanent Marker"`; ctx.textAlign = 'center'; ctx.fillStyle = '#fff'; ctx.fillText(cur, W / 2, y); ctx.restore();
+}
 function renderFrame(t) {
   const ctx = document.getElementById('c').getContext('2d');
   const shot = TIMELINE.shots.find(s => t >= s.start && t < s.start + s.dur) || TIMELINE.shots[TIMELINE.shots.length - 1], lt = t - shot.start;
-  ctx.save(); SCENES[shot.scene](ctx, lt, shot, t); ctx.restore();
+  ctx.save(); SCENES[shot.scene](ctx, lt, shot, t); ctx.restore(); overlays(ctx, t);
   const f = Math.max(shot.start > 0 ? 1 - lt / 0.3 : 0, 1 - (shot.dur - lt) / 0.25, t > TIMELINE.duration - 0.8 ? (t - TIMELINE.duration + 0.8) / 0.8 : 0);
   if (f > 0) { ctx.fillStyle = `rgba(251,250,246,${clamp(f)})`; ctx.fillRect(0, 0, W, H); }
 }

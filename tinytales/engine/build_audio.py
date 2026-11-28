@@ -6,7 +6,7 @@ from kokoro_onnx import Kokoro
 ep = sys.argv[1]; here = os.path.dirname(os.path.abspath(__file__))
 E = json.load(open(f'{ep}/episode.json'))
 k = Kokoro(f'{here}/../models/kokoro-v1.0.onnx', f'{here}/../models/voices-v1.0.bin')
-SR = 48000; gap = E.get('gap', 0.35); t = 0.6; parts = []; shots = []; srt = []; n = 0
+SR = 48000; gap = E.get('gap', 0.35); t = E.get('lead', 0.6); parts = []; shots = []; srt = []; n = 0; caps = []
 for s in E['shots']:
     marks = []; t0 = t
     for text in s['beats']:
@@ -16,7 +16,7 @@ for s in E['shots']:
         a = np.interp(np.arange(0, len(a), sr / SR), np.arange(len(a)), a)        # 24k -> 48k
         d = len(a) / SR; marks.append(round(t - t0, 3)); parts.append((t, a)); n += 1
         f = lambda x: '%02d:%02d:%02d,%03d' % (x // 3600, x % 3600 // 60, x % 60, x * 1000 % 1000)
-        srt.append(f'{n}\n{f(t)} --> {f(t + d)}\n{text}\n')
+        srt.append(f'{n}\n{f(t)} --> {f(t + d)}\n{text}\n'); caps.append({'a': round(t, 3), 'b': round(t + d, 3), 't': text})
         t += d + gap
     t += 0.35  # breath between shots
     shots.append({'scene': s['scene'], 'p': s['p'], 'start': round(t0 - 0.3, 3), 'marks': [round(m + 0.3, 3) for m in marks]})
@@ -55,7 +55,7 @@ T = np.arange(N) / SR; mix *= np.minimum(1, T / 0.5) * np.minimum(1, (total - T)
 mix = mix / np.abs(mix).max() * 0.9
 with wave.open(f'{ep}/soundtrack.wav', 'wb') as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype(np.int16).tobytes())
-open(f'{ep}/timeline.js', 'w').write('const TIMELINE = ' + json.dumps({'duration': round(total, 3), 'fps': 30, 'shots': shots}) + ';\n')
+open(f'{ep}/timeline.js', 'w').write('const TIMELINE = ' + json.dumps({'duration': round(total, 3), 'fps': 30, 'shots': shots, 'caps': caps if E.get('captions') else [], 'hook': E.get('hook', '')}) + ';\n')
 open(f'{ep}/captions.srt', 'w').write('\n'.join(srt))
 words = sum(len(b.split()) for s in E['shots'] for b in s['beats'])
 print('duration %.1fs (%.2f min), %d shots, %d beats, %d words' % (total, total / 60, len(shots), n, words))

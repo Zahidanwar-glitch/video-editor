@@ -1,0 +1,182 @@
+{
+ "title": "Why the world's tallest building is named after another city",
+ "voice": "af_heart",
+ "speed": 0.98,
+ "gap": 0.22,
+ "lead": 0.25,
+ "captions": true,
+ "ticks": true,
+ "hook": "Why is it called|BURJ KHALIFA?",
+ "shots": [
+  {
+   "scene": "vbig",
+   "p": {
+    "doodle": "tower",
+    "lines": [
+     {
+      "t": "Planned name:",
+      "at": 0,
+      "size": 70,
+      "font": "h"
+     },
+     {
+      "t": "BURJ DUBAI",
+      "at": 0,
+      "d": 0.8,
+      "size": 128
+     },
+     {
+      "t": "2009: can't pay its debts",
+      "at": 1,
+      "d": 3.5,
+      "size": 76,
+      "c": "red"
+     }
+    ]
+   },
+   "beats": [
+    "The world's tallest building was supposed to be called Burj Dubai.",
+    "But a lot of Dubai was built on borrowed money. And in two thousand nine, after the financial crisis, its biggest state company couldn't pay its debts on time."
+   ]
+  },
+  {
+   "scene": "map",
+   "p": {
+    "box": [
+     [
+      51.5,
+      21.5
+     ],
+     [
+      57.5,
+      31.5
+     ]
+    ],
+    "zoom": [
+     1,
+     1.06
+    ],
+    "items": [
+     {
+      "k": "circle",
+      "ll": [
+       55.3,
+       25.25
+      ],
+      "at": 0,
+      "r": 60
+     },
+     {
+      "k": "label",
+      "t": "DUBAI",
+      "ll": [
+       55.2,
+       26.6
+      ],
+      "at": 0,
+      "font": "m",
+      "size": 66,
+      "c": "red",
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "ABU DHABI",
+      "ll": [
+       52.5,
+       26.2
+      ],
+      "at": 0,
+      "d": 0.8,
+      "font": "m",
+      "size": 54,
+      "c": "blue",
+      "tag": true
+     },
+     {
+      "k": "arrow",
+      "from": [
+       53.2,
+       25.7
+      ],
+      "to": [
+       54.2,
+       24.6
+      ],
+      "at": 0,
+      "d": 1.2,
+      "c": "blue"
+     },
+     {
+      "k": "label",
+      "t": "$10 billion bailout",
+      "ll": [
+       52.4,
+       28.6
+      ],
+      "at": 0,
+      "d": 2.6,
+      "size": 66,
+      "c": "green",
+      "tag": true
+     },
+     {
+      "k": "arrow",
+      "from": [
+       54.5,
+       24.55
+      ],
+      "to": [
+       55.2,
+       25.1
+      ],
+      "at": 0,
+      "d": 3.0,
+      "c": "green"
+     }
+    ]
+   },
+   "beats": [
+    "So the neighbour with the oil, Abu Dhabi, stepped in with a ten billion dollar bailout."
+   ]
+  },
+  {
+   "scene": "vbig",
+   "p": {
+    "doodle": "tower",
+    "lines": [
+     {
+      "t": "Opened as",
+      "at": 0,
+      "size": 70,
+      "font": "h"
+     },
+     {
+      "t": "BURJ KHALIFA",
+      "at": 0,
+      "d": 1.6,
+      "size": 116,
+      "hl": "red"
+     },
+     {
+      "t": "named after Abu Dhabi's ruler",
+      "at": 0,
+      "d": 3.6,
+      "size": 60,
+      "font": "h"
+     },
+     {
+      "t": "Full story on the channel",
+      "at": 1,
+      "size": 66,
+      "c": "blue"
+     }
+    ]
+   },
+   "beats": [
+    "A few weeks later, the tower opened. As Burj Khalifa. Named after the ruler of Abu Dhabi.",
+    "The full Dubai story is on the channel."
+   ]
+  }
+ ]
+}

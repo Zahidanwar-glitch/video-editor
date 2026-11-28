@@ -6,7 +6,7 @@ const { chromium } = require('playwright'); const http = require('http'), fs = r
   await new Promise(r => srv.listen(0, '127.0.0.1', r));
   const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 2560, height: 1440 } });
   await p.goto(`http://127.0.0.1:${srv.address().port}/brand/brand.html`);
-  for (const [asset, file] of [['logo', 'logo-800.png'], ['watermark', 'watermark.png'], ['banner', 'banner-2560x1440.png'], ['thumb', 'thumb-singapore-1920.png']]) {
+  for (const [asset, file] of [['logo', 'logo-800.png'], ['watermark', 'watermark.png'], ['banner', 'banner-2560x1440.png'], ['thumb', 'thumb-singapore-1920.png'], ['thumb_dubai', 'thumb-dubai-1920.png']]) {
     await p.evaluate(a => window.draw(a), asset); await (await p.$('#c')).screenshot({ path: path.join(__dirname, file), omitBackground: true }); console.log(file);
   }
   await b.close(); srv.close();

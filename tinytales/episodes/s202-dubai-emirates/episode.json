@@ -1,0 +1,234 @@
+{
+ "title": "Emirates started with two rented planes",
+ "voice": "af_heart",
+ "speed": 0.98,
+ "gap": 0.22,
+ "lead": 0.25,
+ "captions": true,
+ "ticks": true,
+ "hook": "How Emirates|really started",
+ "shots": [
+  {
+   "scene": "vbig",
+   "p": {
+    "doodle": "figure_happy",
+    "lines": [
+     {
+      "t": "$10 million",
+      "at": 0,
+      "d": 2.6,
+      "size": 140,
+      "c": "red"
+     },
+     {
+      "t": "+ 2 rented planes",
+      "at": 0,
+      "d": 4.0,
+      "size": 96
+     },
+     {
+      "t": "1985: leased from PIA",
+      "at": 1,
+      "d": 1.5,
+      "size": 76,
+      "c": "blue"
+     }
+    ]
+   },
+   "beats": [
+    "Emirates is one of the biggest airlines in the world. It started with ten million dollars, and two rented planes.",
+    "The year was nineteen eighty-five. The planes, and the crews, were leased from Pakistan International Airlines."
+   ]
+  },
+  {
+   "scene": "map",
+   "p": {
+    "box": [
+     [
+      50,
+      12
+     ],
+     [
+      70,
+      45
+     ]
+    ],
+    "zoom": [
+     1,
+     1.06
+    ],
+    "items": [
+     {
+      "k": "route",
+      "pts": [
+       [
+        55.36,
+        25.25
+       ],
+       [
+        61,
+        25.6
+       ],
+       [
+        67.0,
+        24.86
+       ]
+      ],
+      "at": 0,
+      "c": "red",
+      "w": 10
+     },
+     {
+      "k": "label",
+      "t": "DUBAI",
+      "ll": [
+       51.0,
+       27.6
+      ],
+      "at": 0,
+      "font": "m",
+      "size": 62,
+      "c": "red",
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "KARACHI",
+      "ll": [
+       63.0,
+       22.2
+      ],
+      "at": 0,
+      "d": 1.0,
+      "font": "m",
+      "size": 62,
+      "c": "red",
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "First flight: 25 Oct 1985",
+      "ll": [
+       51.0,
+       33.5
+      ],
+      "at": 0,
+      "d": 1.6,
+      "size": 58,
+      "tag": true
+     }
+    ]
+   },
+   "beats": [
+    "The very first flight went from Dubai to Karachi."
+   ]
+  },
+  {
+   "scene": "map",
+   "p": {
+    "box": [
+     [
+      -10,
+      -55
+     ],
+     [
+      120,
+      72
+     ]
+    ],
+    "zoom": [
+     1,
+     1.03
+    ],
+    "items": [
+     {
+      "k": "range",
+      "ll": [
+       55.3,
+       25.25
+      ],
+      "deg": 61,
+      "at": 0,
+      "d": 1.0,
+      "c": "blue"
+     },
+     {
+      "k": "circle",
+      "ll": [
+       55.3,
+       25.25
+      ],
+      "at": 0,
+      "r": 34
+     },
+     {
+      "k": "label",
+      "t": "8 hours by air",
+      "ll": [
+       8,
+       47
+      ],
+      "at": 0,
+      "d": 1.4,
+      "font": "m",
+      "size": 62,
+      "c": "blue",
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "about 2/3 of the world",
+      "ll": [
+       8,
+       39
+      ],
+      "at": 0,
+      "d": 2.4,
+      "size": 58,
+      "tag": true
+     }
+    ]
+   },
+   "beats": [
+    "Why bother? Because about two thirds of the world lives within eight hours of Dubai."
+   ]
+  },
+  {
+   "scene": "vbig",
+   "p": {
+    "lines": [
+     {
+      "t": "Today",
+      "at": 0,
+      "size": 80,
+      "font": "h"
+     },
+     {
+      "t": "90 million",
+      "at": 0,
+      "d": 0.6,
+      "size": 160,
+      "hl": "green"
+     },
+     {
+      "t": "passengers a year",
+      "at": 0,
+      "d": 1.4,
+      "size": 76,
+      "font": "h"
+     },
+     {
+      "t": "Full story on the channel",
+      "at": 0,
+      "d": 3.6,
+      "size": 66,
+      "c": "blue"
+     }
+    ]
+   },
+   "beats": [
+    "Today its airport handles around ninety million passengers a year. The full story is on the channel."
+   ]
+  }
+ ]
+}

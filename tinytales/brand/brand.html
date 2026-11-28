@@ -30,6 +30,15 @@ window.draw=async(asset)=>{
     g.fillStyle='rgba(251,250,246,0.9)';g.fillRect(507,508,1546,423);
     logo(g,720,720,150);g.textAlign='left';g.textBaseline='alphabetic';g.fillStyle=INK;g.font='400 128px "Permanent Marker"';g.fillText('COIN & COMPASS',920,716);
     line(g,[[920,748],[1500,762],[2010,744]],RED,10);g.font='400 76px "Patrick Hand"';g.fillStyle=INK;g.fillText('How money shapes the map',924,840);g.fillStyle=BLUE;g.font='400 50px "Patrick Hand"';g.fillText('A new explainer every week',924,905);}
+  if(asset==='thumb_dubai'){const W=1920,H=1080;c.width=W;c.height=H;board(g,W,H);
+    const w=await (await fetch('../engine/vendor/countries-10m.json')).json(),f=topojson.feature(w,w.objects.countries);const box=[[49.5,21.5],[58.5,28.5]];
+    f.features=f.features.filter(x=>{const [[a,b],[c2,d]]=d3.geoBounds(x);return c2>box[0][0]&&a<box[1][0]&&d>box[0][1]&&b<box[1][1]&&c2-a<300;});
+    const proj=d3.geoMercator().fitExtent([[-120,-40],[1000,H+40]],{type:'MultiPoint',coordinates:box}),land=new Path2D(d3.geoPath(proj)(f));g.fillStyle='#e9e4d2';g.fill(land);g.strokeStyle=INK;g.lineWidth=6;g.lineJoin='round';g.stroke(land);
+    const s=proj([55.3,25.25]);g.fillStyle=RED;g.beginPath();g.arc(s[0],s[1],24,0,7);g.fill();line(g,ring(s[0],s[1],110,96,0.03),RED,18);
+    line(g,[[s[0]-330,s[1]-250],[s[0]-250,s[1]-140],[s[0]-130,s[1]-70]],RED,18);line(g,[[s[0]-200,s[1]-62],[s[0]-124,s[1]-66],[s[0]-150,s[1]-140]],RED,18);
+    const fd=g.createLinearGradient(820,0,1040,0);fd.addColorStop(0,'rgba(251,250,246,0)');fd.addColorStop(1,'rgba(251,250,246,0.96)');g.fillStyle=fd;g.fillRect(820,0,1100,H);
+    const T=(t,x,y,size,col,hl)=>{g.font=`400 ${size}px "Permanent Marker"`;g.textAlign='left';g.textBaseline='alphabetic';const wd=g.measureText(t).width;if(hl){g.save();g.translate(x-24,y-size*0.86);g.rotate(-0.012);g.fillStyle=hl;g.fillRect(0,0,wd+48,size*1.12);g.restore();}g.fillStyle=col;g.fillText(t,x,y);};
+    T('ONLY 1%',1010,260,180,INK);T('OIL.',1010,450,180,INK);T('SO RICH',1010,700,190,'#fff',RED);T('HOW?',1010,910,180,INK,'#ffd84a');}
   if(asset==='thumb'){const W=1920,H=1080;c.width=W;c.height=H;board(g,W,H);
     const w=await (await fetch('../engine/vendor/countries-10m.json')).json(),f=topojson.feature(w,w.objects.countries);const box=[[96.5,-4.5],[109.5,8.5]];
     f.features=f.features.filter(x=>{const [[a,b],[c2,d]]=d3.geoBounds(x);return c2>box[0][0]&&a<box[1][0]&&d>box[0][1]&&b<box[1][1]&&c2-a<300;});

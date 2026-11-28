@@ -1,0 +1,894 @@
+{
+ "title": "Why Is Dubai So Rich?",
+ "voice": "af_heart",
+ "speed": 0.91,
+ "gap": 0.55,
+ "ticks": true,
+ "shots": [
+  {
+   "scene": "map",
+   "p": {
+    "box": [
+     [
+      -15,
+      -14
+     ],
+     [
+      125,
+      58
+     ]
+    ],
+    "zoom": [
+     1,
+     1.1
+    ],
+    "items": [
+     {
+      "k": "circle",
+      "ll": [
+       55.3,
+       25.25
+      ],
+      "at": 0,
+      "r": 44
+     },
+     {
+      "k": "label",
+      "t": "DUBAI",
+      "ll": [
+       58,
+       17
+      ],
+      "at": 0,
+      "d": 0.4,
+      "font": "m",
+      "size": 76,
+      "c": "red",
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "1950s: a small town on a creek",
+      "ll": [
+       58,
+       10.5
+      ],
+      "at": 0,
+      "d": 3.0,
+      "size": 54,
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "Tallest building on Earth",
+      "ll": [
+       58,
+       5
+      ],
+      "at": 1,
+      "size": 54,
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "Busiest international airport",
+      "ll": [
+       58,
+       -0.5
+      ],
+      "at": 1,
+      "d": 2.6,
+      "size": 54,
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "Oil: about 1% of the economy",
+      "ll": [
+       58,
+       -6
+      ],
+      "at": 2,
+      "d": 3.5,
+      "size": 58,
+      "c": "red",
+      "tag": true
+     }
+    ]
+   },
+   "beats": [
+    "This is Dubai. Seventy years ago it was a small trading town on a creek, with a few tens of thousands of people, and an economy built on fishing and pearls.",
+    "Today it has the tallest building on Earth, the busiest international airport on Earth, and close to four million people.",
+    "And if you think that's because of oil, you're in good company. But oil is only around one percent of Dubai's economy.",
+    "So where did the money actually come from?"
+   ]
+  },
+  {
+   "scene": "notes",
+   "p": {
+    "title": "The short answer",
+    "doodle": "figure",
+    "lines": [
+     {
+      "t": "There was oil. Just not much.",
+      "at": 0
+     },
+     {
+      "t": "So spend it on things",
+      "at": 1
+     },
+     {
+      "t": "that outlive the oil",
+      "at": 1,
+      "d": 1.2
+     },
+     {
+      "t": "Some bets looked mad",
+      "at": 1,
+      "d": 4.0,
+      "c": "blue"
+     },
+     {
+      "t": "One nearly sank the place",
+      "at": 1,
+      "d": 7.0,
+      "c": "red"
+     }
+    ]
+   },
+   "beats": [
+    "The short version is that Dubai did find oil, just not very much of it. And its rulers seem to have understood, pretty early, that it wouldn't last.",
+    "So they spent the oil money on things that would outlive the oil. Some of those bets looked completely mad at the time. And one of them nearly sank the whole place. We'll get to that."
+   ]
+  },
+  {
+   "scene": "title",
+   "p": {
+    "n": "1",
+    "t": "Before the oil"
+   },
+   "beats": [
+    "Part one. Before the oil."
+   ]
+  },
+  {
+   "scene": "notes",
+   "p": {
+    "title": "Dubai, 1950s",
+    "doodle": "figure",
+    "lines": [
+     {
+      "t": "Pearl trade: collapsed in the 1930s",
+      "at": 0,
+      "d": 4.0,
+      "c": "red"
+     },
+     {
+      "t": "Everything depends on the creek",
+      "at": 1
+     },
+     {
+      "t": "...and it's silting up",
+      "at": 1,
+      "d": 6.0,
+      "c": "red"
+     },
+     {
+      "t": "No oil money yet",
+      "at": 2
+     },
+     {
+      "t": "So: borrow, and dredge it",
+      "at": 2,
+      "d": 4.0,
+      "c": "blue"
+     },
+     {
+      "t": "Bigger ships, more trade",
+      "at": 3,
+      "c": "green"
+     },
+     {
+      "t": "Pattern: build ahead of demand",
+      "at": 3,
+      "d": 6.5
+     }
+    ],
+    "big": {
+     "t": "1959",
+     "label": "a loan to dig out the creek",
+     "at": 2
+    }
+   },
+   "beats": [
+    "First, some context. Pearls had been the big export here for generations. Then in the nineteen thirties, Japan started producing cheap cultured pearls, the Great Depression hit, and the market collapsed. So this was a town looking for a new way to make a living.",
+    "So, the nineteen fifties. Dubai's whole advantage is its creek, a natural inlet where trading boats can shelter. The problem is that it's silting up. Bigger boats can't get in, and they're starting to go elsewhere.",
+    "The ruler, Sheikh Rashid, doesn't have the money to fix it. There's no oil yet. So he borrows it, a huge sum for a town that size, and has the creek dredged.",
+    "It works. Bigger ships come in, trade picks up, and the loan gets paid back. And I think that sets the pattern for everything after. Borrow, build something bigger than you currently need, and bet that the traffic will show up."
+   ]
+  },
+  {
+   "scene": "title",
+   "p": {
+    "n": "2",
+    "t": "Not enough oil"
+   },
+   "beats": [
+    "Part two. The oil that wasn't enough."
+   ]
+  },
+  {
+   "scene": "map",
+   "p": {
+    "box": [
+     [
+      45,
+      20.5
+     ],
+     [
+      62,
+      31.5
+     ]
+    ],
+    "zoom": [
+     1,
+     1.08
+    ],
+    "items": [
+     {
+      "k": "label",
+      "t": "SAUDI ARABIA",
+      "ll": [
+       46.2,
+       23.2
+      ],
+      "at": 0,
+      "size": 50
+     },
+     {
+      "k": "label",
+      "t": "IRAN",
+      "ll": [
+       54,
+       30
+      ],
+      "at": 0,
+      "d": 0.3,
+      "size": 50
+     },
+     {
+      "k": "circle",
+      "ll": [
+       55.3,
+       25.25
+      ],
+      "at": 0,
+      "d": 0.6,
+      "r": 44
+     },
+     {
+      "k": "label",
+      "t": "DUBAI",
+      "ll": [
+       56.4,
+       27.2
+      ],
+      "at": 0,
+      "d": 0.8,
+      "font": "m",
+      "size": 60,
+      "c": "red",
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "Oil found offshore: 1966",
+      "ll": [
+       57.2,
+       29.6
+      ],
+      "at": 0,
+      "d": 1.6,
+      "size": 52,
+      "tag": true
+     },
+     {
+      "k": "pin",
+      "ll": [
+       54.37,
+       24.45
+      ],
+      "t": "Abu Dhabi: 90%+ of the oil",
+      "at": 1,
+      "c": "blue",
+      "dx": -560,
+      "dy": 190
+     },
+     {
+      "k": "label",
+      "t": "\"...but his son will ride a camel\"",
+      "ll": [
+       46.2,
+       22.4
+      ],
+      "at": 2,
+      "d": 9.0,
+      "size": 54,
+      "c": "red",
+      "tag": true
+     }
+    ]
+   },
+   "beats": [
+    "Oil finally turns up offshore in nineteen sixty-six. And for a while it matters a lot. But look at the neighbourhood.",
+    "Abu Dhabi, next door, sits on well over ninety percent of the oil in what becomes the United Arab Emirates. Dubai's share is small, and everyone knows it's going to run down within a few decades.",
+    "There's a line often attributed to Sheikh Rashid. My grandfather rode a camel. My father rode a camel. I drive a Mercedes. My son drives a Land Rover. His son will drive a Land Rover. But his son will ride a camel. Whether or not he actually said it, that was the fear."
+   ]
+  },
+  {
+   "scene": "title",
+   "p": {
+    "n": "3",
+    "t": "Build it first"
+   },
+   "beats": [
+    "Part three. Build it first."
+   ]
+  },
+  {
+   "scene": "map",
+   "p": {
+    "box": [
+     [
+      54.72,
+      24.76
+     ],
+     [
+      55.78,
+      25.44
+     ]
+    ],
+    "zoom": [
+     1,
+     1.04
+    ],
+    "items": [
+     {
+      "k": "label",
+      "t": "THE GULF",
+      "ll": [
+       54.88,
+       25.17
+      ],
+      "at": 0,
+      "size": 50,
+      "c": "blue"
+     },
+     {
+      "k": "pin",
+      "ll": [
+       55.29,
+       25.27
+      ],
+      "t": "Port Rashid, 1972",
+      "at": 0,
+      "d": 3.5,
+      "c": "blue",
+      "dx": -470,
+      "dy": -110
+     },
+     {
+      "k": "pin",
+      "ll": [
+       55.06,
+       25.01
+      ],
+      "t": "Jebel Ali, 1979",
+      "at": 1,
+      "c": "red",
+      "dx": 80,
+      "dy": 150
+     },
+     {
+      "k": "label",
+      "t": "35 km of empty desert",
+      "ll": [
+       55.2,
+       25.08
+      ],
+      "at": 1,
+      "d": 3.5,
+      "size": 50,
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "Now: busiest port in the Middle East",
+      "ll": [
+       55.1,
+       24.83
+      ],
+      "at": 2,
+      "size": 52,
+      "c": "green",
+      "tag": true
+     }
+    ]
+   },
+   "beats": [
+    "So here's what they did with the oil money. In the seventies, Dubai builds a big modern port right next to the town. Fine, sensible. And then, before that one's even full, it starts on a second port.",
+    "This one's at Jebel Ali, about thirty-five kilometres down the coast, in what was pretty much empty desert. It opens in nineteen seventy-nine, as the biggest man-made harbour in the world. A lot of people thought it was a vanity project.",
+    "Today it's the busiest port in the Middle East, and one of the busiest container ports on the planet."
+   ]
+  },
+  {
+   "scene": "notes",
+   "p": {
+    "title": "The free zone trick",
+    "doodle": "factory",
+    "lines": [
+     {
+      "t": "1985: a line around the port",
+      "at": 0
+     },
+     {
+      "t": "Usual rule: local partner",
+      "at": 1
+     },
+     {
+      "t": "owns the majority",
+      "at": 1,
+      "d": 1.2
+     },
+     {
+      "t": "Free zone: own 100%",
+      "at": 1,
+      "d": 5.5,
+      "c": "green"
+     },
+     {
+      "t": "No corporate tax",
+      "at": 1,
+      "d": 7.5,
+      "c": "green"
+     },
+     {
+      "t": "Copied for media, finance, tech",
+      "at": 2,
+      "d": 5.0,
+      "c": "blue"
+     },
+     {
+      "t": "Income tax for individuals: 0%",
+      "at": 3,
+      "c": "green"
+     }
+    ]
+   },
+   "beats": [
+    "The port was only half the idea. In nineteen eighty-five, Dubai draws a line around the land next to it, and calls it a free zone.",
+    "Normally, back then, a foreign company in the Emirates needed a local partner who owned the majority. Inside the free zone, that rule didn't apply. You could own a hundred percent, pay no corporate tax, and take all your profits home.",
+    "It's basically the Singapore playbook, come on in, just with more sand. Thousands of companies took the offer, and Dubai has copied the trick again and again since, with free zones for media, for finance, for tech.",
+    "And for the people who come to work there, there's no income tax at all. Which, if you're a banker in London paying forty-five percent, is quite the sales pitch."
+   ]
+  },
+  {
+   "scene": "title",
+   "p": {
+    "n": "4",
+    "t": "The address"
+   },
+   "beats": [
+    "Part four. The address."
+   ]
+  },
+  {
+   "scene": "map",
+   "p": {
+    "box": [
+     [
+      -28,
+      -38
+     ],
+     [
+      142,
+      66
+     ]
+    ],
+    "zoom": [
+     1,
+     1.04
+    ],
+    "items": [
+     {
+      "k": "circle",
+      "ll": [
+       55.3,
+       25.25
+      ],
+      "at": 0,
+      "r": 34
+     },
+     {
+      "k": "label",
+      "t": "EUROPE",
+      "ll": [
+       8,
+       49
+      ],
+      "at": 0,
+      "d": 1.6,
+      "size": 56
+     },
+     {
+      "k": "label",
+      "t": "INDIA",
+      "ll": [
+       73,
+       20
+      ],
+      "at": 0,
+      "d": 3.0,
+      "size": 56
+     },
+     {
+      "k": "label",
+      "t": "EAST ASIA",
+      "ll": [
+       100,
+       36
+      ],
+      "at": 0,
+      "d": 4.6,
+      "size": 56
+     },
+     {
+      "k": "label",
+      "t": "AFRICA",
+      "ll": [
+       14,
+       6
+      ],
+      "at": 0,
+      "d": 6.0,
+      "size": 56
+     },
+     {
+      "k": "range",
+      "ll": [
+       55.3,
+       25.25
+      ],
+      "deg": 61,
+      "at": 1,
+      "c": "blue"
+     },
+     {
+      "k": "label",
+      "t": "8 hours by air",
+      "ll": [
+       58,
+       -14
+      ],
+      "at": 1,
+      "d": 0.8,
+      "font": "m",
+      "size": 64,
+      "c": "blue",
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "about 2/3 of the world's people",
+      "ll": [
+       58,
+       -24
+      ],
+      "at": 1,
+      "d": 1.8,
+      "size": 54,
+      "tag": true
+     }
+    ]
+   },
+   "beats": [
+    "Now look at where Dubai actually sits. Europe's that way, India's just across the water, East Asia's over there, and Africa's right below.",
+    "The usual claim is that about two thirds of the world's population lives within an eight hour flight. Which makes it a pretty good place to change planes."
+   ]
+  },
+  {
+   "scene": "notes",
+   "p": {
+    "title": "An airline from almost nothing",
+    "doodle": "figure_happy",
+    "lines": [
+     {
+      "t": "1985: Emirates starts",
+      "at": 0
+     },
+     {
+      "t": "2 planes rented from PIA",
+      "at": 0,
+      "d": 5.5,
+      "c": "blue"
+     },
+     {
+      "t": "First flight: Dubai to Karachi",
+      "at": 1
+     },
+     {
+      "t": "\"Don't come back for more\"",
+      "at": 2,
+      "c": "red"
+     },
+     {
+      "t": "Today: ~90 million",
+      "at": 3,
+      "d": 3.0,
+      "c": "green"
+     },
+     {
+      "t": "passengers a year",
+      "at": 3,
+      "d": 3.8,
+      "c": "green"
+     }
+    ],
+    "big": {
+     "t": "$10M",
+     "label": "the whole starting budget",
+     "at": 0
+    }
+   },
+   "beats": [
+    "So in nineteen eighty-five, Dubai starts an airline. And the budget is tiny. About ten million dollars, and two planes rented from Pakistan International Airlines, crews included.",
+    "The first Emirates flight goes from Dubai to Karachi, with a Pakistani captain.",
+    "The government's instruction was more or less, here's your ten million, don't come back for more. And unusually for a state airline, it mostly didn't.",
+    "Forty years on, Emirates is one of the biggest long-haul airlines in the world, and Dubai's airport handles around ninety million passengers a year. That's more international travellers than any other airport."
+   ]
+  },
+  {
+   "scene": "title",
+   "p": {
+    "n": "5",
+    "t": "Selling the skyline"
+   },
+   "beats": [
+    "Part five. Selling the skyline."
+   ]
+  },
+  {
+   "scene": "map",
+   "p": {
+    "box": [
+     [
+      54.72,
+      24.76
+     ],
+     [
+      55.78,
+      25.44
+     ]
+    ],
+    "zoom": [
+     1.02,
+     1.07
+    ],
+    "items": [
+     {
+      "k": "label",
+      "t": "2002: foreigners can buy property",
+      "ll": [
+       54.8,
+       25.36
+      ],
+      "at": 1,
+      "size": 52,
+      "c": "blue",
+      "tag": true
+     },
+     {
+      "k": "pin",
+      "ll": [
+       55.135,
+       25.115
+      ],
+      "t": "Palm-shaped islands",
+      "at": 1,
+      "d": 3.5,
+      "c": "green",
+      "dx": -520,
+      "dy": -90
+     },
+     {
+      "k": "pin",
+      "ll": [
+       55.274,
+       25.197
+      ],
+      "t": "Burj Khalifa: 828 m",
+      "at": 1,
+      "d": 6.0,
+      "c": "red",
+      "dx": 90,
+      "dy": 170
+     },
+     {
+      "k": "label",
+      "t": "The stunts were the marketing",
+      "ll": [
+       55.05,
+       24.84
+      ],
+      "at": 2,
+      "d": 3.5,
+      "font": "m",
+      "size": 54,
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "15 million+ visitors a year",
+      "ll": [
+       54.8,
+       25.3
+      ],
+      "at": 3,
+      "d": 3.0,
+      "size": 54,
+      "c": "green",
+      "tag": true
+     }
+    ]
+   },
+   "beats": [
+    "By the two thousands, Dubai has ports, an airline, and free zones. What it does next is turn itself into the product.",
+    "It lets foreigners buy property, which was a big deal in the Gulf. It builds a hotel shaped like a sail, islands shaped like a palm tree, and then the tallest building in the world, at eight hundred and twenty-eight metres.",
+    "And I know it's easy to roll your eyes at all that. But the stunts were the marketing. They put a city that most people couldn't have pointed to on a map, onto every travel show on television.",
+    "And it worked. Tourism went from an afterthought to one of the biggest parts of the economy. These days the city gets well over fifteen million overnight visitors a year."
+   ]
+  },
+  {
+   "scene": "title",
+   "p": {
+    "n": "6",
+    "t": "The catch"
+   },
+   "beats": [
+    "Part six. The catch."
+   ]
+  },
+  {
+   "scene": "notes",
+   "p": {
+    "title": "2009",
+    "doodle": "figure_sad",
+    "lines": [
+     {
+      "t": "Built on borrowed money",
+      "at": 0
+     },
+     {
+      "t": "2008 crisis: property down ~50%",
+      "at": 0,
+      "d": 6.0,
+      "c": "red"
+     },
+     {
+      "t": "State company can't pay on time",
+      "at": 1,
+      "c": "red"
+     },
+     {
+      "t": "Abu Dhabi steps in",
+      "at": 2,
+      "c": "blue"
+     },
+     {
+      "t": "Burj Dubai > Burj Khalifa",
+      "at": 2,
+      "d": 8.5
+     },
+     {
+      "t": "Works... until it doesn't",
+      "at": 3
+     }
+    ],
+    "big": {
+     "t": "$10bn",
+     "label": "bailout from the neighbour",
+     "at": 2
+    }
+   },
+   "beats": [
+    "Okay, the near-disaster I promised. A lot of that building was done on borrowed money. And in two thousand eight the global financial crisis hits, property prices in Dubai fall by about half, and the loans come due.",
+    "In late two thousand nine, Dubai's biggest state company tells its lenders it can't pay on time. Markets around the world wobble.",
+    "Abu Dhabi, the neighbour with the oil, steps in with a ten billion dollar bailout. A few weeks later, the world's tallest building opens. It was supposed to be called Burj Dubai. It opens as Burj Khalifa, named after the ruler of Abu Dhabi.",
+    "So the borrow and build model works, right up until the moment it doesn't."
+   ]
+  },
+  {
+   "scene": "notes",
+   "p": {
+    "title": "Who it works for",
+    "doodle": "figure",
+    "lines": [
+     {
+      "t": "~9 in 10 residents: foreigners",
+      "at": 0
+     },
+     {
+      "t": "Built and run by migrant labour",
+      "at": 0,
+      "d": 7.0
+     },
+     {
+      "t": "Visa tied to one employer",
+      "at": 1,
+      "c": "red"
+     },
+     {
+      "t": "Some rules loosened since",
+      "at": 1,
+      "d": 5.0
+     },
+     {
+      "t": "Almost no path to citizenship",
+      "at": 2,
+      "c": "red"
+     }
+    ]
+   },
+   "beats": [
+    "The other catch is about people. Roughly nine out of ten people living in Dubai are foreigners. There are well-paid professionals, sure. But the city was physically built, and is still run, by a huge workforce of labourers from South Asia and elsewhere, often on low pay.",
+    "For a long time, their right to stay was tied to a single employer, which left a lot of room for abuse. Some of those rules have been loosened, but human rights groups say the problems haven't gone away.",
+    "And there's almost no path to citizenship for any of them. You can spend thirty years building the place, and you're still a guest."
+   ]
+  },
+  {
+   "scene": "notes",
+   "p": {
+    "title": "So where did the money come from?",
+    "doodle": "figure_happy",
+    "lines": [
+     {
+      "t": "A little oil to start",
+      "at": 0
+     },
+     {
+      "t": "Spent on ports, planes, free zones",
+      "at": 0,
+      "d": 3.5,
+      "c": "green"
+     },
+     {
+      "t": "Like Singapore: an address",
+      "at": 1
+     },
+     {
+      "t": "...with more debt and more risk",
+      "at": 1,
+      "d": 6.0,
+      "c": "red"
+     },
+     {
+      "t": "Next: Switzerland",
+      "at": 2,
+      "c": "blue"
+     },
+     {
+      "t": "Subscribe for the next one",
+      "at": 3,
+      "c": "blue"
+     }
+    ]
+   },
+   "beats": [
+    "So, where did Dubai's money come from? A little oil got it started. But most of it came from spending that oil money on ports, planes and free zones before the oil ran out, and making itself the place where three continents change planes and swap cargo.",
+    "If that sounds a lot like Singapore, I think that's fair. Both are small places that turned a good address into a business. Dubai just did it faster, with more debt, and with a lot more risk.",
+    "Which makes the next one interesting. Because Switzerland has no coast, no ports, and no oil at all. And it's richer than both of them.",
+    "That's the next video. Subscribe if you want to see it, and thanks for watching."
+   ]
+  }
+ ]
+}

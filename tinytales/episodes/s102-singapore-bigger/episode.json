@@ -1,0 +1,211 @@
+{
+ "title": "The country that keeps getting bigger",
+ "voice": "af_heart",
+ "speed": 0.98,
+ "gap": 0.22,
+ "lead": 0.25,
+ "captions": true,
+ "ticks": true,
+ "hook": "This country keeps|getting BIGGER",
+ "shots": [
+  {
+   "scene": "map",
+   "p": {
+    "box": [
+     [
+      103.53,
+      0.8
+     ],
+     [
+      104.13,
+      1.87
+     ]
+    ],
+    "zoom": [
+     1,
+     1.05
+    ],
+    "items": [
+     {
+      "k": "label",
+      "t": "SINGAPORE",
+      "ll": [
+       103.74,
+       1.36
+      ],
+      "at": 0,
+      "font": "m",
+      "size": 62
+     },
+     {
+      "k": "label",
+      "t": "+25% land since the 1960s",
+      "ll": [
+       103.555,
+       1.6
+      ],
+      "at": 0,
+      "d": 1.6,
+      "size": 58,
+      "c": "green",
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "imported sand, filled-in sea",
+      "ll": [
+       103.555,
+       1.54
+      ],
+      "at": 1,
+      "size": 54,
+      "tag": true
+     },
+     {
+      "k": "pin",
+      "ll": [
+       103.99,
+       1.36
+      ],
+      "t": "Changi Airport",
+      "at": 2,
+      "c": "red",
+      "dx": -330,
+      "dy": 190
+     }
+    ]
+   },
+   "beats": [
+    "This country is about a quarter bigger than it was in the nineteen sixties. And it didn't invade anybody.",
+    "Singapore just kept importing sand, and filling in the sea.",
+    "Its airport, Changi, sits largely on land that used to be water."
+   ]
+  },
+  {
+   "scene": "map",
+   "p": {
+    "box": [
+     [
+      103.53,
+      0.8
+     ],
+     [
+      104.13,
+      1.87
+     ]
+    ],
+    "zoom": [
+     1.05,
+     1.1
+    ],
+    "items": [
+     {
+      "k": "label",
+      "t": "SINGAPORE",
+      "ll": [
+       103.74,
+       1.36
+      ],
+      "at": 0,
+      "font": "m",
+      "size": 62
+     },
+     {
+      "k": "route",
+      "pts": [
+       [
+        103.74,
+        1.7
+       ],
+       [
+        103.765,
+        1.48
+       ],
+       [
+        103.79,
+        1.4
+       ]
+      ],
+      "at": 0,
+      "d": 1.5,
+      "c": "blue",
+      "w": 14
+     },
+     {
+      "k": "label",
+      "t": "water from Malaysia",
+      "ll": [
+       103.57,
+       1.6
+      ],
+      "at": 0,
+      "d": 2.0,
+      "size": 58,
+      "c": "blue",
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "deal ends in 2061",
+      "ll": [
+       103.57,
+       1.54
+      ],
+      "at": 0,
+      "d": 6.0,
+      "size": 58,
+      "c": "red",
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "NEWater: recycled",
+      "ll": [
+       103.6,
+       1.17
+      ],
+      "at": 1,
+      "d": 1.0,
+      "size": 60,
+      "c": "green",
+      "tag": true
+     }
+    ]
+   },
+   "beats": [
+    "It did something similar with drinking water. It doesn't have enough, so a big share comes through pipes from Malaysia, under a deal that ends in twenty sixty-one.",
+    "So it built plants that recycle wastewater back into drinking water. It's cleaner than it sounds."
+   ]
+  },
+  {
+   "scene": "vbig",
+   "p": {
+    "doodle": "figure_happy",
+    "lines": [
+     {
+      "t": "No land? Make some.",
+      "at": 0,
+      "size": 92
+     },
+     {
+      "t": "No water? Recycle it.",
+      "at": 0,
+      "d": 0.8,
+      "size": 92,
+      "c": "blue"
+     },
+     {
+      "t": "Full story on the channel",
+      "at": 0,
+      "d": 1.6,
+      "size": 66,
+      "c": "red"
+     }
+    ]
+   },
+   "beats": [
+    "There's a lot more like this in the full video."
+   ]
+  }
+ ]
+}

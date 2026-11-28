@@ -1,0 +1,307 @@
+{
+ "title": "The gap a quarter of world trade squeezes through",
+ "voice": "af_heart",
+ "speed": 0.98,
+ "gap": 0.22,
+ "lead": 0.25,
+ "captions": true,
+ "ticks": true,
+ "hook": "Why this tiny island|is so rich",
+ "shots": [
+  {
+   "scene": "map",
+   "p": {
+    "box": [
+     [
+      94,
+      -8
+     ],
+     [
+      110,
+      20
+     ]
+    ],
+    "zoom": [
+     1,
+     1.06
+    ],
+    "items": [
+     {
+      "k": "route",
+      "pts": [
+       [
+        84,
+        5.6
+       ],
+       [
+        92,
+        6.2
+       ],
+       [
+        96.2,
+        6.0
+       ],
+       [
+        98.6,
+        4.6
+       ],
+       [
+        100.4,
+        3.0
+       ],
+       [
+        101.9,
+        2.1
+       ],
+       [
+        103.1,
+        1.35
+       ],
+       [
+        104.2,
+        1.2
+       ],
+       [
+        105.4,
+        2.4
+       ],
+       [
+        108,
+        5.5
+       ],
+       [
+        113,
+        9.5
+       ]
+      ],
+      "at": 0,
+      "ships": 16,
+      "speed": 0.07,
+      "hl": [
+       0.2,
+       0.62
+      ]
+     },
+     {
+      "k": "label",
+      "t": "1/4 of world sea trade",
+      "ll": [
+       94.8,
+       12.6
+      ],
+      "at": 0,
+      "d": 1.5,
+      "size": 58,
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "Strait of Malacca",
+      "ll": [
+       94.8,
+       9.4
+      ],
+      "at": 1,
+      "font": "m",
+      "size": 58,
+      "c": "blue",
+      "tag": true
+     },
+     {
+      "k": "arrow",
+      "from": [
+       97.6,
+       8.5
+      ],
+      "to": [
+       99.3,
+       4.3
+      ],
+      "at": 1,
+      "d": 0.5,
+      "c": "blue"
+     }
+    ]
+   },
+   "beats": [
+    "Roughly a quarter of everything the world ships by sea squeezes through this one gap.",
+    "It's called the Strait of Malacca, and at its narrowest it's only a few kilometres wide."
+   ]
+  },
+  {
+   "scene": "map",
+   "p": {
+    "box": [
+     [
+      99.5,
+      -4.5
+     ],
+     [
+      108,
+      10.5
+     ]
+    ],
+    "zoom": [
+     1,
+     1.06
+    ],
+    "items": [
+     {
+      "k": "route",
+      "pts": [
+       [
+        84,
+        5.6
+       ],
+       [
+        92,
+        6.2
+       ],
+       [
+        96.2,
+        6.0
+       ],
+       [
+        98.6,
+        4.6
+       ],
+       [
+        100.4,
+        3.0
+       ],
+       [
+        101.9,
+        2.1
+       ],
+       [
+        103.1,
+        1.35
+       ],
+       [
+        104.2,
+        1.2
+       ],
+       [
+        105.4,
+        2.4
+       ],
+       [
+        108,
+        5.5
+       ],
+       [
+        113,
+        9.5
+       ]
+      ],
+      "at": 0,
+      "d": -0.3,
+      "ships": 16,
+      "speed": 0.07
+     },
+     {
+      "k": "circle",
+      "ll": [
+       103.82,
+       1.33
+      ],
+      "at": 0,
+      "r": 70
+     },
+     {
+      "k": "label",
+      "t": "no oil, no farmland",
+      "ll": [
+       103.2,
+       4.6
+      ],
+      "at": 0,
+      "d": 1.5,
+      "size": 56,
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "SINGAPORE",
+      "ll": [
+       103.6,
+       6.3
+      ],
+      "at": 1,
+      "font": "m",
+      "size": 70,
+      "c": "red",
+      "tag": true
+     },
+     {
+      "k": "label",
+      "t": "fuel + repairs + cargo",
+      "ll": [
+       100.0,
+       8.6
+      ],
+      "at": 1,
+      "d": 2.0,
+      "size": 54,
+      "tag": true
+     }
+    ]
+   },
+   "beats": [
+    "And right at the exit, there's a tiny island with no oil and almost no farmland.",
+    "That's Singapore. Every one of those ships needs fuel, repairs, and somewhere to swap cargo."
+   ]
+  },
+  {
+   "scene": "vbig",
+   "p": {
+    "lines": [
+     {
+      "t": "1965",
+      "at": 0,
+      "size": 90,
+      "font": "h"
+     },
+     {
+      "t": "$500",
+      "at": 0,
+      "d": 0.4,
+      "size": 180,
+      "c": "red"
+     },
+     {
+      "t": "2023",
+      "at": 0,
+      "d": 3.2,
+      "size": 90,
+      "font": "h"
+     },
+     {
+      "t": "$85,000",
+      "at": 0,
+      "d": 3.6,
+      "size": 160,
+      "hl": "green"
+     },
+     {
+      "t": "income per person",
+      "at": 0,
+      "d": 4.2,
+      "size": 64,
+      "font": "h"
+     },
+     {
+      "t": "Full story on the channel",
+      "at": 1,
+      "size": 66,
+      "c": "blue"
+     }
+    ]
+   },
+   "beats": [
+    "Which is a big part of how it went from about five hundred dollars a person in nineteen sixty-five, to richer than the United States.",
+    "The full story is on the channel."
+   ]
+  }
+ ]
+}
