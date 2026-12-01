@@ -1,187 +1,187 @@
 1
-00:00:00,600 --> 00:00:10,354
-This is Dubai. Seventy years ago it was a small trading town on a creek, with a few tens of thousands of people, and an economy built on fishing and pearls.
+00:00:00,300 --> 00:00:04,473
+Oil is only about one percent of Dubai's economy. One percent.
 
 2
-00:00:10,904 --> 00:00:18,323
-Today it has the tallest building on Earth, the busiest international airport on Earth, and close to four million people.
+00:00:05,113 --> 00:00:12,785
+And yet this city has the tallest building on Earth, the busiest international airport on Earth, and close to four million people.
 
 3
-00:00:18,873 --> 00:00:25,781
-And if you think that's because of oil, you're in good company. But oil is only around one percent of Dubai's economy.
+00:00:13,425 --> 00:00:18,660
+Seventy years ago, it was a small trading town on a creek, living off fishing and pearls.
 
 4
-00:00:26,331 --> 00:00:28,491
-So where did the money actually come from?
+00:00:19,300 --> 00:00:22,625
+So if it isn't oil, where did the money actually come from?
 
 5
-00:00:29,391 --> 00:00:38,179
+00:00:23,615 --> 00:00:32,403
 The short version is that Dubai did find oil, just not very much of it. And its rulers seem to have understood, pretty early, that it wouldn't last.
 
 6
-00:00:38,729 --> 00:00:49,356
+00:00:33,043 --> 00:00:43,670
 So they spent the oil money on things that would outlive the oil. Some of those bets looked completely mad at the time. And one of them nearly sank the whole place. We'll get to that.
 
 7
-00:00:50,256 --> 00:00:51,842
+00:00:44,660 --> 00:00:46,246
 Part one. Before the oil.
 
 8
-00:00:52,742 --> 00:01:09,381
+00:00:47,236 --> 00:01:03,875
 First, some context. Pearls had been the big export here for generations. Then in the nineteen thirties, Japan started producing cheap cultured pearls, the Great Depression hit, and the market collapsed. So this was a town looking for a new way to make a living.
 
 9
-00:01:09,931 --> 00:01:23,640
+00:01:04,515 --> 00:01:18,224
 So, the nineteen fifties. Dubai's whole advantage is its creek, a natural inlet where trading boats can shelter. The problem is that it's silting up. Bigger boats can't get in, and they're starting to go elsewhere.
 
 10
-00:01:24,190 --> 00:01:34,540
+00:01:18,864 --> 00:01:29,214
 The ruler, Sheikh Rashid, doesn't have the money to fix it. There's no oil yet. So he borrows it, a huge sum for a town that size, and has the creek dredged.
 
 11
-00:01:35,090 --> 00:01:49,213
+00:01:29,854 --> 00:01:43,978
 It works. Bigger ships come in, trade picks up, and the loan gets paid back. And I think that sets the pattern for everything after. Borrow, build something bigger than you currently need, and bet that the traffic will show up.
 
 12
-00:01:50,113 --> 00:01:52,304
+00:01:44,968 --> 00:01:47,158
 Part two. The oil that wasn't enough.
 
 13
-00:01:53,204 --> 00:02:00,479
+00:01:48,148 --> 00:01:55,423
 Oil finally turns up offshore in nineteen sixty-six. And for a while it matters a lot. But look at the neighbourhood.
 
 14
-00:02:01,029 --> 00:02:13,351
+00:01:56,063 --> 00:02:08,385
 Abu Dhabi, next door, sits on well over ninety percent of the oil in what becomes the United Arab Emirates. Dubai's share is small, and everyone knows it's going to run down within a few decades.
 
 15
-00:02:13,901 --> 00:02:32,222
+00:02:09,025 --> 00:02:27,346
 There's a line often attributed to Sheikh Rashid. My grandfather rode a camel. My father rode a camel. I drive a Mercedes. My son drives a Land Rover. His son will drive a Land Rover. But his son will ride a camel. Whether or not he actually said it, that was the fear.
 
 16
-00:02:33,122 --> 00:02:34,820
+00:02:28,336 --> 00:02:30,035
 Part three. Build it first.
 
 17
-00:02:35,720 --> 00:02:49,159
+00:02:31,024 --> 00:02:44,463
 So here's what they did with the oil money. In the seventies, Dubai builds a big modern port right next to the town. Fine, sensible. And then, before that one's even full, it starts on a second port.
 
 18
-00:02:49,709 --> 00:03:05,044
+00:02:45,103 --> 00:03:00,438
 This one's at Jebel Ali, about thirty-five kilometres down the coast, in what was pretty much empty desert. It opens in nineteen seventy-nine, as the biggest man-made harbour in the world. A lot of people thought it was a vanity project.
 
 19
-00:03:05,594 --> 00:03:11,499
+00:03:01,078 --> 00:03:06,983
 Today it's the busiest port in the Middle East, and one of the busiest container ports on the planet.
 
 20
-00:03:12,399 --> 00:03:20,695
+00:03:07,973 --> 00:03:16,269
 The port was only half the idea. In nineteen eighty-five, Dubai draws a line around the land next to it, and calls it a free zone.
 
 21
-00:03:21,245 --> 00:03:36,137
+00:03:16,909 --> 00:03:31,801
 Normally, back then, a foreign company in the Emirates needed a local partner who owned the majority. Inside the free zone, that rule didn't apply. You could own a hundred percent, pay no corporate tax, and take all your profits home.
 
 22
-00:03:36,687 --> 00:03:50,103
+00:03:32,441 --> 00:03:45,857
 It's basically the Singapore playbook, come on in, just with more sand. Thousands of companies took the offer, and Dubai has copied the trick again and again since, with free zones for media, for finance, for tech.
 
 23
-00:03:50,653 --> 00:04:00,430
+00:03:46,497 --> 00:03:56,274
 And for the people who come to work there, there's no income tax at all. Which, if you're a banker in London paying forty-five percent, is quite the sales pitch.
 
 24
-00:04:01,330 --> 00:04:02,923
+00:03:57,264 --> 00:03:58,857
 Part four. The address.
 
 25
-00:04:03,823 --> 00:04:12,758
+00:03:59,847 --> 00:04:08,782
 Now look at where Dubai actually sits. Europe's that way, India's just across the water, East Asia's over there, and Africa's right below.
 
 26
-00:04:13,308 --> 00:04:22,392
+00:04:09,422 --> 00:04:18,506
 The usual claim is that about two thirds of the world's population lives within an eight hour flight. Which makes it a pretty good place to change planes.
 
 27
-00:04:23,292 --> 00:04:35,157
+00:04:19,496 --> 00:04:31,361
 So in nineteen eighty-five, Dubai starts an airline. And the budget is tiny. About ten million dollars, and two planes rented from Pakistan International Airlines, crews included.
 
 28
-00:04:35,707 --> 00:04:40,765
+00:04:32,001 --> 00:04:37,059
 The first Emirates flight goes from Dubai to Karachi, with a Pakistani captain.
 
 29
-00:04:41,315 --> 00:04:50,041
+00:04:37,699 --> 00:04:46,426
 The government's instruction was more or less, here's your ten million, don't come back for more. And unusually for a state airline, it mostly didn't.
 
 30
-00:04:50,591 --> 00:05:03,820
+00:04:47,066 --> 00:05:00,294
 Forty years on, Emirates is one of the biggest long-haul airlines in the world, and Dubai's airport handles around ninety million passengers a year. That's more international travellers than any other airport.
 
 31
-00:05:04,720 --> 00:05:06,791
+00:05:01,284 --> 00:05:03,355
 Part five. Selling the skyline.
 
 32
-00:05:07,691 --> 00:05:15,183
+00:05:04,345 --> 00:05:11,837
 By the two thousands, Dubai has ports, an airline, and free zones. What it does next is turn itself into the product.
 
 33
-00:05:15,733 --> 00:05:29,170
+00:05:12,477 --> 00:05:25,915
 It lets foreigners buy property, which was a big deal in the Gulf. It builds a hotel shaped like a sail, islands shaped like a palm tree, and then the tallest building in the world, at eight hundred and twenty-eight metres.
 
 34
-00:05:29,720 --> 00:05:41,012
+00:05:26,555 --> 00:05:37,846
 And I know it's easy to roll your eyes at all that. But the stunts were the marketing. They put a city that most people couldn't have pointed to on a map, onto every travel show on television.
 
 35
-00:05:41,562 --> 00:05:52,576
+00:05:38,486 --> 00:05:49,500
 And it worked. Tourism went from an afterthought to one of the biggest parts of the economy. These days the city gets well over fifteen million overnight visitors a year.
 
 36
-00:05:53,476 --> 00:05:55,028
+00:05:50,490 --> 00:05:52,042
 Part six. The catch.
 
 37
-00:05:55,928 --> 00:06:10,076
+00:05:53,032 --> 00:06:07,180
 Okay, the near-disaster I promised. A lot of that building was done on borrowed money. And in two thousand eight the global financial crisis hits, property prices in Dubai fall by about half, and the loans come due.
 
 38
-00:06:10,626 --> 00:06:18,803
+00:06:07,820 --> 00:06:15,997
 In late two thousand nine, Dubai's biggest state company tells its lenders it can't pay on time. Markets around the world wobble.
 
 39
-00:06:19,353 --> 00:06:35,540
+00:06:16,637 --> 00:06:32,824
 Abu Dhabi, the neighbour with the oil, steps in with a ten billion dollar bailout. A few weeks later, the world's tallest building opens. It was supposed to be called Burj Dubai. It opens as Burj Khalifa, named after the ruler of Abu Dhabi.
 
 40
-00:06:36,090 --> 00:06:40,147
+00:06:33,464 --> 00:06:37,521
 So the borrow and build model works, right up until the moment it doesn't.
 
 41
-00:06:41,047 --> 00:06:58,314
+00:06:38,511 --> 00:06:55,778
 The other catch is about people. Roughly nine out of ten people living in Dubai are foreigners. There are well-paid professionals, sure. But the city was physically built, and is still run, by a huge workforce of labourers from South Asia and elsewhere, often on low pay.
 
 42
-00:06:58,864 --> 00:07:10,961
+00:06:56,418 --> 00:07:08,515
 For a long time, their right to stay was tied to a single employer, which left a lot of room for abuse. Some of those rules have been loosened, but human rights groups say the problems haven't gone away.
 
 43
-00:07:11,511 --> 00:07:18,781
+00:07:09,155 --> 00:07:16,425
 And there's almost no path to citizenship for any of them. You can spend thirty years building the place, and you're still a guest.
 
 44
-00:07:19,681 --> 00:07:35,480
+00:07:17,415 --> 00:07:33,214
 So, where did Dubai's money come from? A little oil got it started. But most of it came from spending that oil money on ports, planes and free zones before the oil ran out, and making itself the place where three continents change planes and swap cargo.
 
 45
-00:07:36,030 --> 00:07:48,065
+00:07:33,854 --> 00:07:45,889
 If that sounds a lot like Singapore, I think that's fair. Both are small places that turned a good address into a business. Dubai just did it faster, with more debt, and with a lot more risk.
 
 46
-00:07:48,615 --> 00:07:57,022
+00:07:46,529 --> 00:07:54,936
 Which makes the next one interesting. Because Switzerland has no coast, no ports, and no oil at all. And it's richer than both of them.
 
 47
-00:07:57,572 --> 00:08:02,170
+00:07:55,576 --> 00:08:00,174
 That's the next video. Subscribe if you want to see it, and thanks for watching.

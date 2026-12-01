@@ -2,7 +2,7 @@
  "title": "Why Is Dubai So Rich?",
  "voice": "af_heart",
  "speed": 0.91,
- "gap": 0.55,
+ "gap": 0.64,
  "ticks": true,
  "shots": [
   {
@@ -30,6 +30,7 @@
        25.25
       ],
       "at": 0,
+      "d": -3,
       "r": 44
      },
      {
@@ -40,7 +41,7 @@
        17
       ],
       "at": 0,
-      "d": 0.4,
+      "d": -3,
       "font": "m",
       "size": 76,
       "c": "red",
@@ -48,14 +49,15 @@
      },
      {
       "k": "label",
-      "t": "1950s: a small town on a creek",
+      "t": "Oil: about 1% of the economy",
       "ll": [
        58,
        10.5
       ],
       "at": 0,
-      "d": 3.0,
-      "size": 54,
+      "d": -0.4,
+      "size": 58,
+      "c": "red",
       "tag": true
      },
      {
@@ -66,6 +68,7 @@
        5
       ],
       "at": 1,
+      "d": 1.0,
       "size": 54,
       "tag": true
      },
@@ -77,30 +80,28 @@
        -0.5
       ],
       "at": 1,
-      "d": 2.6,
+      "d": 3.4,
       "size": 54,
       "tag": true
      },
      {
       "k": "label",
-      "t": "Oil: about 1% of the economy",
+      "t": "1950s: a small town on a creek",
       "ll": [
        58,
        -6
       ],
       "at": 2,
-      "d": 3.5,
-      "size": 58,
-      "c": "red",
+      "size": 54,
       "tag": true
      }
     ]
    },
    "beats": [
-    "This is Dubai. Seventy years ago it was a small trading town on a creek, with a few tens of thousands of people, and an economy built on fishing and pearls.",
-    "Today it has the tallest building on Earth, the busiest international airport on Earth, and close to four million people.",
-    "And if you think that's because of oil, you're in good company. But oil is only around one percent of Dubai's economy.",
-    "So where did the money actually come from?"
+    "Oil is only about one percent of Dubai's economy. One percent.",
+    "And yet this city has the tallest building on Earth, the busiest international airport on Earth, and close to four million people.",
+    "Seventy years ago, it was a small trading town on a creek, living off fishing and pearls.",
+    "So if it isn't oil, where did the money actually come from?"
    ]
   },
   {
@@ -890,5 +891,6 @@
     "That's the next video. Subscribe if you want to see it, and thanks for watching."
    ]
   }
- ]
+ ],
+ "lead": 0.3
 }
